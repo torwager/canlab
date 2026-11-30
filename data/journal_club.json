@@ -1,7 +1,118 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "channel": null,
  "items": [
+  {
+   "id": "shared2026behaviorally",
+   "slack_ts": "1796075246.919009",
+   "shared_on": "2026-11-30",
+   "shared_by": "Byeol",
+   "n_comments": 0,
+   "reactions": [],
+   "url": "https://www.ovid.com/jnls/bsam/fulltext/00006842-197507000-00007~behaviorally-conditioned-immunosuppression",
+   "doi": null,
+   "title": "Behaviorally Conditioned Immunosuppression : Psychosomatic Medicine",
+   "abstract": "An illness-induced taste aversion was conditioned in rats by pairing saccharin with cyclophosphamide, an immunosuppressive agent. Three days after...",
+   "authors": [],
+   "journal": "",
+   "year": null,
+   "pdf_url": null,
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1796075246919009",
+   "kind": "link"
+  },
+  {
+   "id": "shared2026justy",
+   "slack_ts": "1796075246.919009",
+   "shared_on": "2026-11-30",
+   "shared_by": "Byeol",
+   "n_comments": 0,
+   "reactions": [],
+   "url": "https://www.jneurosci.org/content/25/9/2330.short",
+   "doi": null,
+   "title": "Link on jneurosci.org",
+   "abstract": null,
+   "authors": [],
+   "journal": "",
+   "year": null,
+   "pdf_url": null,
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1796075246919009",
+   "kind": "paper",
+   "title_unresolved": true
+  },
+  {
+   "id": "kirchhof2018learned",
+   "slack_ts": "1796075246.919009",
+   "shared_on": "2026-11-30",
+   "shared_by": "Byeol",
+   "n_comments": 0,
+   "reactions": [],
+   "url": "https://www.pnas.org/doi/abs/10.1073/pnas.1720548115",
+   "doi": "10.1073/pnas.1720548115",
+   "title": "Learned immunosuppressive placebo responses in renal transplant patients",
+   "abstract": "Significance Akin to other physiological responses, immune functions can be modified in humans through associative conditioning procedures as part of a learned placebo response. However, it is unclear whether learned immune responses can be produced in patient populations already receiving an immunosuppressive regimen. In the present study, we demonstrate in renal transplant patients who were already receiving immunosuppressive treatment that learned immunosuppressive placebo responses increased efficacy of immunosuppressive medication. These data demonstrate that behavioral conditioning of drug responses may be a promising tool that could be used as a placebo-based dose-reduction strategy in an ongoing immunopharmacological regimen, the aim being to limit unwanted drug adverse effects and to improve treatment efficacy.",
+   "authors": [
+    "Kirchhof, J.",
+    "Petrakova, L.",
+    "Brinkhoff, A.",
+    "Benson, S.",
+    "Schmidt, J.",
+    "Unteroberdörster, M.",
+    "Wilde, B.",
+    "Kaptchuk, T. J.",
+    "Witzke, O.",
+    "Schedlowski, M."
+   ],
+   "journal": "Proceedings of the National Academy of Sciences",
+   "year": 2018,
+   "pdf_url": null,
+   "type": "journal-article",
+   "pmid": "29610294",
+   "pmcid": "PMC5910853",
+   "oa_url": "https://www.pnas.org/content/pnas/115/16/4223.full.pdf",
+   "publisher_url": "https://doi.org/10.1073/pnas.1720548115",
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1796075246919009",
+   "kind": "paper",
+   "tags": {
+    "topic": [
+     "placebo",
+     "expectation_learning",
+     "clinical",
+     "brain_body"
+    ],
+    "approach": [
+     "pharmacology",
+     "behavioral"
+    ],
+    "type": [
+     "empirical"
+    ]
+   },
+   "summary": "Renal transplant patients receiving immunosuppressive drugs were conditioned with taste cues to produce learned placebo responses that enhanced the efficacy of their ongoing immunosuppressive treatment.",
+   "key_finding": "Behavioral conditioning paired with immunosuppressive drugs boosted immunosuppressive efficacy in transplant patients, suggesting placebo-based dose-reduction potential.",
+   "free_keywords": [
+    "immunosuppression",
+    "organ transplant",
+    "associative conditioning",
+    "cyclosporine A",
+    "psychoneuroimmunology"
+   ],
+   "classification": {
+    "taxonomy_version": "1.1.0",
+    "prompt_version": "1.2.0",
+    "model": "anthropic:claude-sonnet-5",
+    "input_mode": "abstract",
+    "confidence": 0.75,
+    "notes": "Only abstract available; no neuroimaging data, tagged based on clinical/behavioral conditioning design.",
+    "classified_at": "2026-11-30T23:25:00Z",
+    "usage": {
+     "input_tokens": 355,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 4224,
+     "output_tokens": 301,
+     "cost_usd": 0.01428
+    }
+   }
+  },
   {
    "id": "shared2026justx",
    "slack_ts": "1795674533.871179",
