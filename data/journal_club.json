@@ -1,7 +1,251 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-02",
  "channel": null,
  "items": [
+  {
+   "id": "maheo2026hippocampal",
+   "slack_ts": "1796156278.376209",
+   "shared_on": "2026-12-01",
+   "shared_by": "Vivek Sagar",
+   "n_comments": 4,
+   "reactions": [
+    {
+     "name": "👍",
+     "count": 2
+    }
+   ],
+   "url": "https://www.nature.com/articles/s41593-026-02519-2",
+   "doi": "10.1038/s41593-026-02519-2",
+   "title": "Hippocampal reactivation of aversive experience promotes a slow-breathing recovery state",
+   "abstract": "Adaptive responses to threat require both defensive behaviors that minimize danger and mechanisms that restore physiological balance. The behavioral and neural substrates of such recovery processes remain poorly defined. Here, using a two-location fear conditioning paradigm in male mice, we identify a distinct slow-breathing immobility state that emerges after threat avoidance in safe parts of the environment and supports poststress recovery. This state is characterized by 2- to 4-Hz respiration and hippocampal reactivation of the aversive experience during sharp-wave ripples (SWRs). Post-task stress levels were predicted by the balance between time spent in defensive freezing and in the slow-breathing recovery state, rather than by the number of shocks received. Disruption of hippocampal SWRs reduced the occurrence of this state and increased stress levels, whereas diazepam promoted this state while suppressing SWRs, dissociating immediate physiological relief from hippocampus-dependent processes. These findings identify a brain&#8211;body recovery state that regulates stress and suggest that hippocampal reactivation contributes to emotional resilience. Mah&#233;o, Bagur et al. show that after escaping danger, mice enter a distinct slow-breathing state that promotes recovery from stress, revealing that recovery is an active physiological process rather than a passive return to baseline.",
+   "authors": [
+    "Mahéo, B.",
+    "Bagur, S.",
+    "Hayhurst, C.",
+    "Bryzgalov, D.",
+    "Chouvaeff, M.",
+    "Callas, E.",
+    "Schmidt, C.",
+    "Gallopin, T.",
+    "Benchenane, K."
+   ],
+   "journal": "Nature Neuroscience",
+   "year": 2026,
+   "pdf_url": "https://www.nature.com/articles/s41593-026-02519-2.pdf",
+   "type": "journal-article",
+   "pmid": "43104062",
+   "pmcid": null,
+   "oa_url": "https://www.nature.com/articles/s41593-026-02519-2.pdf",
+   "publisher_url": "https://doi.org/10.1038/s41593-026-02519-2",
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1796156278376209",
+   "kind": "paper",
+   "tags": {
+    "topic": [
+     "stress",
+     "brain_body"
+    ],
+    "approach": [
+     "psychophysiology",
+     "pharmacology"
+    ],
+    "type": [
+     "empirical"
+    ]
+   },
+   "summary": "In mice, fear conditioning experiments revealed a hippocampus-dependent slow-breathing recovery state marked by sharp-wave ripple reactivation of aversive memories that promotes stress recovery after threat.",
+   "key_finding": "Disrupting hippocampal sharp-wave ripples reduced occurrence of the slow-breathing recovery state and increased stress levels, while diazepam promoted the state but suppressed ripples, dissociating physiological relief from hippocampal memory processes.",
+   "free_keywords": [
+    "sharp-wave ripples",
+    "fear conditioning",
+    "respiration",
+    "hippocampus",
+    "stress recovery",
+    "diazepam",
+    "mice"
+   ],
+   "classification": {
+    "taxonomy_version": "1.1.0",
+    "prompt_version": "1.2.0",
+    "model": "anthropic:claude-sonnet-5",
+    "input_mode": "abstract",
+    "confidence": 0.75,
+    "notes": "Non-human animal study using electrophysiology and behavioral measures; no fMRI or human neuroimaging involved.",
+    "classified_at": "2026-12-02T07:59:36Z",
+    "usage": {
+     "input_tokens": 556,
+     "cache_read_input_tokens": 4224,
+     "cache_creation_input_tokens": 0,
+     "output_tokens": 321,
+     "cost_usd": 0.00517
+    }
+   }
+  },
+  {
+   "id": "shared2026verifying",
+   "slack_ts": "1796086082.230599",
+   "shared_on": "2026-12-01",
+   "shared_by": "tor",
+   "n_comments": 0,
+   "reactions": [],
+   "url": "https://lnkd.in/p/ePTahFNx",
+   "doi": null,
+   "title": "Verifying your browser | OpenReview | Yukiyasu Kamitani",
+   "abstract": "Two new papers from our lab are now available on OpenReview for the NeurIPS 2026 Workshop on Foundation Models for the Brain and Body. As interest grows in scaling brain decoding and building foundation models for neural data, both studies step back to examine what linear mathematics alone determines in cross-subject alignment and out-of-distribution generalization. 1. An Exact Linear Solver for Content-Loss Neural Code Conversion Hideki Izumi, Haibao Wang, and Yukiyasu Kamitani <https://lnkd.in/gCNm4dAb> Shows that under fixed linear decoders, the full L2-regularized content-loss neural code conversion objective reduces to a unique closed-form spectral solution without iterative optimization, yielding a cross-subject converter determined solely by the objective. 2. Training-Target Spectra Induce Graded Shrinkage in Brain Decoder Predictions Kenya Otsuka, Yoshihiro Nagano, and Yukiyasu Kamitani <https://lnkd.in/gfZabisW> Introduces the directional prediction scale ratio to show that brain decoder predictions shrink in a graded manner along the eigendirections of training targets, beyond binary subspace collapse, highlighting how training stimulus coverage shapes generalization to unseen content. #NeurIPS2026 #NeuroAI #BrainDecoding #ComputationalNeuroscience #FoundationModels",
+   "authors": [],
+   "journal": "LinkedIn",
+   "year": null,
+   "pdf_url": null,
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1796086082230599",
+   "kind": "link"
+  },
+  {
+   "id": "delity2026multiverse",
+   "slack_ts": "1796086019.865689",
+   "shared_on": "2026-12-01",
+   "shared_by": "tor",
+   "n_comments": 0,
+   "reactions": [
+    {
+     "name": "👍",
+     "count": 8
+    }
+   ],
+   "url": "https://doi.org/10.1097/j.pain.0000000000003996",
+   "doi": "10.1097/j.pain.0000000000003996",
+   "title": "A multiverse approach to heat-evoked skin conductance analysis: evaluating the influence of analytic pipeline on associations between skin conductance and pain",
+   "abstract": "Abstract Indices of physiological arousal and sympathetic nervous system activity provide important information about pain that can supplement verbal reports. Numerous studies focus on electrodermal activity, which is easy to measure and can provide insights on relationships between pain and arousal through the quantification of skin-conductance response (SCR). Despite SCR's value, there is no standard way to quantify SCR in response to noxious stimulation, and conclusions may vary depending on analytic approaches. We used a multiverse analysis to evaluate associations between SCR and pain across 8 studies of thermal pain in healthy volunteers (total n = 567). For each data set, SCRs were quantified using 5 common analysis approaches (preprocessing only; manual scoring; automated scoring; model-based analysis; physiological pain classifier), leading to 18 distinct SCR measures. Associations with pain and temperature were strongest when automated scoring was combined with manual artifact detection, regardless of model comparison approach, study type, and whether pain was rated continuously or categorically. More specifically, Bayesian and model-based comparisons revealed the strongest associations with pain when the software Ledalab quantified the sum of amplitudes on each trial and we excluded trials with artifacts. We apply these findings across data sets both with and without psychological interventions to show that subjective pain statistically mediates associations between temperature and heat-evoked SCR, and that SCR is modulated by pain-predictive cues regardless of verbal instruction. This work advances a simple analysis pipeline that can be adopted in future pain studies to improve efficiency and reproducibility and aid the development of objective pain biomarkers.",
+   "authors": [
+    "Delity, M. J.",
+    "Barhoum, S.",
+    "Yu, Q.",
+    "Sherwood, K.",
+    "Mischkowski, D.",
+    "Necka, E. A.",
+    "Lee, I.",
+    "Dildine, T. C.",
+    "Pereira, F.",
+    "Atlas, L. Y."
+   ],
+   "journal": "Pain",
+   "year": 2026,
+   "pdf_url": null,
+   "type": "journal-article",
+   "pmid": "42152694",
+   "pmcid": null,
+   "oa_url": "https://doi.org/10.31234/osf.io/gkds8_v1",
+   "publisher_url": "https://doi.org/10.1097/j.pain.0000000000003996",
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1796086019865689",
+   "kind": "paper",
+   "tags": {
+    "topic": [
+     "pain",
+     "brain_body",
+     "expectation_learning"
+    ],
+    "approach": [
+     "psychophysiology",
+     "mega_analysis",
+     "mediation",
+     "machine_learning",
+     "neuroimaging_methods"
+    ],
+    "type": [
+     "empirical"
+    ]
+   },
+   "summary": "",
+   "key_finding": null,
+   "free_keywords": [],
+   "classification": {
+    "taxonomy_version": "1.1.0",
+    "prompt_version": "1.2.0",
+    "model": "anthropic:claude-sonnet-5",
+    "input_mode": "abstract",
+    "confidence": 0.5,
+    "notes": null,
+    "classified_at": "2026-12-02T07:59:32Z",
+    "usage": {
+     "input_tokens": 664,
+     "cache_read_input_tokens": 4224,
+     "cache_creation_input_tokens": 0,
+     "output_tokens": 126,
+     "cost_usd": 0.00343
+    }
+   }
+  },
+  {
+   "id": "lee2026lifeinspired",
+   "slack_ts": "1796085319.268209",
+   "shared_on": "2026-12-01",
+   "shared_by": "Byeol",
+   "n_comments": 0,
+   "reactions": [
+    {
+     "name": "👍🏽",
+     "count": 2
+    }
+   ],
+   "url": "https://www.nature.com/articles/s42256-026-01296-8",
+   "doi": "10.1038/s42256-026-01296-8",
+   "title": "Life-inspired interoceptive artificial intelligence for autonomous and adaptive agents",
+   "abstract": "Despite remarkable advances in artificial intelligence (AI), building agents that can autonomously pursue goals while adapting to continuously changing environments remains a fundamental challenge. Living organisms naturally exhibit such adaptive autonomy, offering a compelling source of inspiration for how artificial systems might achieve similar capabilities. Here we focus on interoception&#8212;the process of monitoring and regulating internal bodily states to maintain internal homeostasis&#8212;which underwrites an organism&#8217;s survival. Developing interoceptive AI requires abstracting internal states from their biological instantiation into functional and mathematical representations that are applicable to artificial systems. This requires explicit factorization of state variables representing internal and external environments, together with mathematical formalization of life-inspired properties governing internal-state dynamics. Importantly, internal states can also function as universally available and intrinsically valuable contexts, serving as stable reference signals that modulate learning and behaviour under changing external environments. In addition, interoception-related biological processes, such as neuromodulatory mechanisms, can be incorporated to support context-dependent adaptive behaviour. Overall, this Perspective presents a unified account on how interoception can enhance autonomy and adaptivity in artificial agents by integrating insights from cybernetics with recent advances in theories of life, reinforcement learning and neuroscience. Lee, Oh et al. propose interoception as a biologically inspired framework for building more autonomous and adaptive AI agents, learning from living organisms to build autonomous and adaptive intelligence.",
+   "authors": [
+    "Lee, S.",
+    "Oh, Y.",
+    "An, H.",
+    "Yoon, H.",
+    "Friston, K. J.",
+    "Hong, S. J.",
+    "Woo, C."
+   ],
+   "journal": "Nature Machine Intelligence",
+   "year": 2026,
+   "pdf_url": "https://www.nature.com/articles/s42256-026-01296-8.pdf",
+   "type": "journal-article",
+   "oa_url": "https://arxiv.org/pdf/2309.05999",
+   "publisher_url": "https://doi.org/10.1038/s42256-026-01296-8",
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1796085319268209",
+   "kind": "paper",
+   "tags": {
+    "topic": [
+     "brain_body",
+     "cognitive_control"
+    ],
+    "approach": [
+     "computational_model",
+     "ai_integration"
+    ],
+    "type": [
+     "review"
+    ]
+   },
+   "summary": "This perspective proposed a biologically inspired framework in which interoception—monitoring and regulating internal bodily states—could enhance autonomy and adaptivity in artificial agents.",
+   "key_finding": null,
+   "free_keywords": [
+    "interoception",
+    "homeostasis",
+    "cybernetics",
+    "reinforcement learning",
+    "autonomous agents",
+    "neuromodulation"
+   ],
+   "classification": {
+    "taxonomy_version": "1.1.0",
+    "prompt_version": "1.2.0",
+    "model": "anthropic:claude-sonnet-5",
+    "input_mode": "abstract",
+    "confidence": 0.75,
+    "notes": "Abstract-only; type set to review since it is a theoretical Perspective synthesizing cybernetics, reinforcement learning and neuroscience rather than new empirical data.",
+    "classified_at": "2026-12-02T07:59:30Z",
+    "usage": {
+     "input_tokens": 631,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 4224,
+     "output_tokens": 243,
+     "cost_usd": 0.01425
+    }
+   }
+  },
   {
    "id": "shared2026behaviorally",
    "slack_ts": "1796075246.919009",
