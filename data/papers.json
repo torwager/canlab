@@ -806,7 +806,7 @@
    "Lux, B. K.",
    "Kos, M. C.",
    "Ward, D.",
-   "Kolling IV, F. W.",
+   "Kolling, F. W., IV",
    "Li, X.",
    "Jakubzick, C. V.",
    "Wager, T. D."
@@ -815,7 +815,7 @@
    "Lux BK",
    "Kos MC",
    "Ward D",
-   "Kolling IV FW",
+   "Kolling FW",
    "Li X",
    "Jakubzick CV",
    "Wager TD"
@@ -827,7 +827,7 @@
   "volume": null,
   "issue": null,
   "pages": null,
-  "citation": "Lux, B. K., Kos, M. C., Ward, D., Kolling IV, F. W., Li, X., Jakubzick, C. V., & Wager, T. D. (preprint). Vicarious trauma primes innate immunity and reconfigures human brain networks. bioRxiv. https://doi.org/10.64898/2026.01.05.697785",
+  "citation": "Lux, B. K., Kos, M. C., Ward, D., Kolling, F. W., IV, Li, X., Jakubzick, C. V., & Wager, T. D. (preprint). Vicarious trauma primes innate immunity and reconfigures human brain networks. bioRxiv. https://doi.org/10.64898/2026.01.05.697785",
   "doi": "10.64898/2026.01.05.697785",
   "pmid": "41542437",
   "pmcid": null,
@@ -4150,6 +4150,106 @@
   "crossref_checked": true,
   "citation_original": "Ibonie, S. G., Villanueva, C. M., Reddan, M. C., Rosa, L., Hargrove, R., Weinstock, L. M., Carter, M., Wager, T. D., Zaki, J., & Gruber, J. (2026). Prosocial behaviors across bipolar and major depressive mood disorders: A preliminary investigation. Journal of Affective Disorders, 412(122073), 122073. [PDF]",
   "citations_refreshed": "2026-11-29"
+ },
+ {
+  "title": "Witnessing others' suffering is associated with divergent mitochondrial transcriptional programs in human monocytes",
+  "authors": [
+   "Lux, B. K.",
+   "Kos, M. C.",
+   "Li, X.",
+   "Kolling, F. W., IV",
+   "Picard, M.",
+   "Jakubzick, C. V.",
+   "Wager, T. D."
+  ],
+  "authors_short": [
+   "Lux BK",
+   "Kos MC",
+   "Li X",
+   "Kolling FW",
+   "Picard M",
+   "Jakubzick CV",
+   "Wager TD"
+  ],
+  "year": 2026,
+  "date": "2026-11-28",
+  "status": "preprint",
+  "kind": "preprint",
+  "journal": "bioRxiv",
+  "volume": null,
+  "issue": null,
+  "pages": null,
+  "doi": "10.64898/2026.11.23.762555",
+  "pmid": null,
+  "pmcid": null,
+  "openalex_id": "https://openalex.org/W7240535788",
+  "abstract": "Witnessing others' suffering can elicit a physiological stress response, yet its effects on the broader transcriptional programs of human immune cells remain poorly characterized. To characterize these responses at the cellular level, we examined monocyte transcriptional responses to witnessing others' suffering in 55 participants using a counterbalanced, within-subject experiment. Participants viewed documentaries depicting animal suffering (observed trauma, OT) or positive human-animal interactions (observed community, OC) on separate days, with circulating monocytes collected before and after each viewing for RNA sequencing. Mitochondrial DNA-encoded protein-coding transcripts (mt-mRNAs) showed greater pre-to-post increases following OT than OC, whereas nine nuclear-encoded mitochondrial pathways (MitoPathways), involved in metabolism, detoxification, and signaling, showed lower post-viewing expression under OT. The association between baseline and post-viewing expression was also weaker under OT for the mt-mRNAs and selected MitoPathways, suggesting baseline-dependent transcriptional responses. Genome-wide principal component analysis identified a stable axis of transcriptional variation positively associated with mt-mRNA changes and negatively associated with the nuclear-encoded MitoPathways that showed the opposite pattern with mt-mRNAs. Genes at opposite ends of this axis were enriched for intracellular molecular turnover and metabolic regulation versus cellular trafficking and signaling, extending beyond canonical adversity-related inflammatory signatures. Together, these findings reveal divergent mtDNA- and nuclear-encoded mitochondrial transcriptional patterns embedded within broader variation in monocyte gene expression, linking the experience of witnessing others' suffering to coordinated changes in innate immune cell transcription.",
+  "cited_by_count": 0,
+  "oa_status": "green",
+  "oa_url": "https://doi.org/10.64898/2026.11.23.762555",
+  "landing_url": "https://doi.org/10.64898/2026.11.23.762555",
+  "keywords": [
+   "monocytes",
+   "mitochondrial transcriptome",
+   "animal suffering",
+   "human-animal interaction",
+   "emotional stress response",
+   "gene expression variation",
+   "principal component analysis"
+  ],
+  "links": [
+   {
+    "type": "pdf",
+    "label": "PDF (preprint)",
+    "url": "pdf/lux2026witnessing.pdf",
+    "url_original": "https://www.biorxiv.org/content/10.64898/2026.11.23.762555v1.full.pdf",
+    "version": "preprint"
+   }
+  ],
+  "source": "openalex (added by Tor Wager)",
+  "id": "lux2026witnessing",
+  "date_added": "2026-12-03",
+  "has_pdf": true,
+  "tags": {
+   "topic": [
+    "empathy",
+    "stress",
+    "brain_body",
+    "emotion"
+   ],
+   "approach": [
+    "genetics",
+    "psychophysiology",
+    "behavioral"
+   ],
+   "type": [
+    "empirical"
+   ]
+  },
+  "summary": "In a within-subject experiment with 55 people, monocyte RNA sequencing before and after watching documentaries of animal suffering versus positive human-animal interactions showed divergent mitochondrial transcriptional responses to witnessing suffering.",
+  "key_finding": "Witnessing suffering increased mitochondrial DNA-encoded transcripts more than the control film but lowered nine nuclear-encoded mitochondrial pathways, along a stable genome-wide axis of monocyte gene expression; the changes were not explained by empathy, emotion ratings or autonomic responses.",
+  "free_keywords": [
+   "monocytes",
+   "mitochondria",
+   "mtDNA transcripts",
+   "RNA sequencing",
+   "vicarious trauma",
+   "observed suffering",
+   "innate immunity",
+   "MitoPathways"
+  ],
+  "classification": {
+   "taxonomy_version": "1.1.0",
+   "prompt_version": "1.2.0",
+   "model": "Claude Code (manual)",
+   "input_mode": "full_text",
+   "confidence": 0.85,
+   "notes": "Tagged by hand from the full text. fMRI was collected in the larger study but not analysed in this paper, so fmri is not tagged; genetics covers the gene-expression analyses; psychophysiology and behavioral cover heart rate, skin conductance and emotion ratings tested as covariates.",
+   "classified_at": "2026-12-03T12:06:09Z"
+  },
+  "citation": "Lux, B. K., Kos, M. C., Li, X., Kolling, F. W., IV, Picard, M., Jakubzick, C. V., & Wager, T. D. (preprint). Witnessing others' suffering is associated with divergent mitochondrial transcriptional programs in human monocytes. bioRxiv. https://doi.org/10.64898/2026.11.23.762555",
+  "authors_truncated": false,
+  "preprint_doi": null
  },
  {
   "id": "ashar2025pain",
