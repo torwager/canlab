@@ -42,7 +42,13 @@
   const posts = await CL.getJSON("data/news_posts.json");
   let media = { items: [], updated: "" };
   try { media = await CL.getJSON("data/news.json"); } catch (e) { /* feed not built yet */ }
-  const items = posts.map(p => ({ kind: "post", id: p.id, d: p.date, t: p.title, html: p.html, img: p.image, src: p.source_url })).concat((media.items || []).map(m => ({ kind: "media", id: m.id || m.url, d: m.date, t: m.title, url: m.url, source: m.source, snippet: m.snippet, mkind: m.kind })));
+  // a media item that a lab post already covers (same article link) is shown once, as the post
+  const normUrl = u => String(u || "").replace(/^https?:\/\/(www\.)?/, "").replace(/[?#].*$/, "").replace(/\/$/, "").toLowerCase();
+  // (media links are Google News redirects, so the article title is matched too)
+  const normT = t => String(t || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  const postTitles = posts.map(p => normT(p.title));
+  const postUrls = new Set(posts.flatMap(p => [p.source_url, ...(p.links || [])]).filter(Boolean).map(normUrl));
+  const items = posts.map(p => ({ kind: "post", id: p.id, d: p.date, t: p.title, html: p.html, img: p.image, src: p.source_url })).concat((media.items || []).filter(m => !postUrls.has(normUrl(m.url)) && !(normT(m.title).length > 20 && postTitles.some(t => t.includes(normT(m.title))))).map(m => ({ kind: "media", id: m.id || m.url, d: m.date, t: m.title, url: m.url, source: m.source, snippet: m.snippet, mkind: m.kind })));
   items.sort((a, b) => (b.d || "").localeCompare(a.d || ""));
   let tab = "all";
   function render() {
