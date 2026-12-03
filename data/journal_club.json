@@ -1,7 +1,85 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "channel": null,
  "items": [
+  {
+   "id": "lux2026spontaneous",
+   "slack_ts": "1796265435.155489",
+   "shared_on": "2026-12-03",
+   "shared_by": "Byeol",
+   "n_comments": 1,
+   "reactions": [
+    {
+     "name": "❤️",
+     "count": 8
+    }
+   ],
+   "url": "https://www.nature.com/articles/s44271-026-00498-5",
+   "doi": "10.1038/s44271-026-00498-5",
+   "title": "Spontaneous thought dynamics as a signature of positive and negative affectivity",
+   "abstract": "Spontaneous thought unfolds as a dynamic stream that reflects continuously changing internal states and is closely tied to individual differences in mental health. However, quantifying the temporal structure of spontaneous thought remains challenging due to limited behavioral paradigms and analytic tools that preserve its continuous, multidimensional nature. Here, we introduced Density Map-Based Predictive Modeling, a framework that characterizes spontaneous thought dynamics elicited by the Free Association Semantic Task within valence&#8211;self-relevance&#8211;time space. Density Map-Based Predictive Modeling summarizes each individual&#8217;s thought stream using rating and vector density maps that capture both where thoughts concentrate and how they transition over time. Across multiple independent datasets (total N&#8201;=&#8201;392), Density Map-Based Predictive Modeling yields robust, generalizable predictions of positive affectivity and negative affectivity using principal component regression. Feature analysis indicated that affectivity is reflected not only in the content of thoughts, but also in transition dynamics, with self-relevance as a key organizing dimension. Furthermore, higher predicted positive affectivity was associated with lower salivary C-reactive protein, suggesting a link between thought dynamics and inflammation. Together, these findings establish a scalable, interpretable approach for quantifying spontaneous thought dynamics and relating them to transdiagnostic affective traits and potential physiological correlates. Density Map-Based Predictive Modeling (DMPM) quantifies spontaneous thought dynamics in valence&#8211;selfrelevance&#8211;time space to predict positive and negative affectivity across independent datasets, linking thought-dynamic signatures to salivary Creactive protein.",
+   "authors": [
+    "Lux, B. K.",
+    "Lee, E.",
+    "Han, J.",
+    "Lee, S.",
+    "Gim, S.",
+    "Choi, I.",
+    "Woo, C."
+   ],
+   "journal": "Communications Psychology",
+   "year": 2026,
+   "pdf_url": "https://www.nature.com/articles/s44271-026-00498-5.pdf",
+   "type": "journal-article",
+   "pmid": "42426190",
+   "pmcid": "PMC13728162",
+   "oa_url": "https://www.nature.com/articles/s44271-026-00498-5_reference.pdf",
+   "publisher_url": "https://doi.org/10.1038/s44271-026-00498-5",
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1796265435155489",
+   "kind": "paper",
+   "tags": {
+    "topic": [
+     "emotion",
+     "brain_body",
+     "clinical"
+    ],
+    "approach": [
+     "machine_learning",
+     "behavioral",
+     "mega_analysis"
+    ],
+    "type": [
+     "empirical"
+    ]
+   },
+   "summary": "The authors developed Density Map-Based Predictive Modeling to quantify spontaneous thought dynamics from a Free Association Semantic Task and used it to predict positive and negative affectivity across multiple datasets.",
+   "key_finding": "DMPM generalizably predicted positive and negative affectivity, with self-relevance as a key organizing dimension, and higher predicted positive affectivity was associated with lower salivary C-reactive protein.",
+   "free_keywords": [
+    "spontaneous thought",
+    "mind-wandering",
+    "affectivity",
+    "C-reactive protein",
+    "predictive modeling",
+    "density map",
+    "transdiagnostic"
+   ],
+   "classification": {
+    "taxonomy_version": "1.1.0",
+    "prompt_version": "1.2.0",
+    "model": "anthropic:claude-sonnet-5",
+    "input_mode": "abstract",
+    "confidence": 0.7,
+    "notes": "No neuroimaging data; behavioral task with physiological (CRP) correlate; machine_learning tagged for principal component regression with cross-dataset generalization.",
+    "classified_at": "2026-12-03T12:37:34Z",
+    "usage": {
+     "input_tokens": 691,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 4224,
+     "output_tokens": 330,
+     "cost_usd": 0.01524
+    }
+   }
+  },
   {
    "id": "maheo2026hippocampal",
    "slack_ts": "1796156278.376209",
