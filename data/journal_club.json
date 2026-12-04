@@ -1,7 +1,90 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "channel": null,
  "items": [
+  {
+   "id": "abdulla2026stability",
+   "slack_ts": "1796318052.163909",
+   "shared_on": "2026-12-03",
+   "shared_by": "Hsin-Yun Tsai",
+   "n_comments": 2,
+   "reactions": [
+    {
+     "name": "👍",
+     "count": 4
+    }
+   ],
+   "url": "https://www.nature.com/articles/s41467-026-78367-2",
+   "doi": "10.1038/s41467-026-78367-2",
+   "title": "Stability of neural manifolds at minimal dimensionality despite motor representational drift",
+   "abstract": "Recent work has modeled the generation of movement as emerging from a latent dynamical system. While the relationship between recorded neural populations and latent variables is non-stationary, latent trajectories populate low-dimensional manifolds that appear stable over time. However, the dimensionality of these manifolds and their relationship to motor cortical circuitry remains unclear. We propose a simple framework for extracting labeled latent variables that maintain a fixed relationship to movement parameters in a two-dimensional reaching task. Despite only capturing 3-7% of total variance and spanning two dimensions, this supervised method outperforms other common methods at an offline decoding task, and explains the long-term stability of neural manifolds observed in previous literature. We demonstrate that changes in the encoding map (from neurons to latents) are the dominant source of drift in motor cortex, while the latent map (from latents to behavior) remains stable over years. Additionally, we find that, for a two-dimensional task, neural structure is constrained by task complexity, limiting the insights that neural manifolds offer onto underlying circuitry. Our results motivate future studies to uncover causal relationships between neural computation and behavior. This work investigates the interpretations and limitations of neural manifolds. While the neurons encoding movement drift over time, their latent activity patterns maintain a stable structure over years, shaped by constraints of experimental tasks.",
+   "authors": [
+    "Abdulla, M. U.",
+    "Clarke, S. E.",
+    "Jun, E. J.",
+    "Nuyujukian, P.",
+    "Kao, J. C.",
+    "Stavisky, S. D.",
+    "Shenoy, K. V.",
+    "Wechsler, M.",
+    "Paraskevopoulou, A.",
+    "Risch, M.",
+    "Ryu, S. I.",
+    "Bray, I. E.",
+    "Ling, A.",
+    "Silvernagel, M.",
+    "Marshall, K.",
+    "Tor, A.",
+    "Wu, Y.",
+    "Hunt, S."
+   ],
+   "journal": "Nature Communications",
+   "year": 2026,
+   "pdf_url": "https://www.nature.com/articles/s41467-026-78367-2.pdf",
+   "type": "journal-article",
+   "oa_url": "https://www.nature.com/articles/s41467-026-78367-2_reference.pdf",
+   "publisher_url": "https://doi.org/10.1038/s41467-026-78367-2",
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1796318052163909",
+   "kind": "paper",
+   "tags": {
+    "topic": [
+     "cognitive_control"
+    ],
+    "approach": [
+     "machine_learning",
+     "computational_model"
+    ],
+    "type": [
+     "empirical"
+    ]
+   },
+   "summary": "The authors analyzed years-long neural recordings from monkey motor cortex during reaching and found that low-dimensional latent manifolds remain stable despite representational drift, which is driven mainly by changes in the neuron-to-latent encoding map.",
+   "key_finding": "A supervised two-dimensional latent variable method captured only 3-7% of variance yet outperformed other decoding methods, showing stable latent-to-behavior mapping over years while the encoding map from neurons to latents drifted.",
+   "free_keywords": [
+    "neural manifolds",
+    "representational drift",
+    "motor cortex",
+    "latent dynamics",
+    "reaching task",
+    "decoding stability"
+   ],
+   "classification": {
+    "taxonomy_version": "1.1.0",
+    "prompt_version": "1.2.0",
+    "model": "anthropic:claude-sonnet-5",
+    "input_mode": "abstract",
+    "confidence": 0.5,
+    "notes": "This paper falls outside CANlab's typical pain/emotion/placebo focus; topic tags are approximate fits for a motor neuroscience study.",
+    "classified_at": "2026-12-04T19:04:37Z",
+    "usage": {
+     "input_tokens": 553,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 4224,
+     "output_tokens": 608,
+     "cost_usd": 0.01775
+    }
+   }
+  },
   {
    "id": "lux2026spontaneous",
    "slack_ts": "1796265435.155489",
