@@ -1,7 +1,259 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "channel": null,
  "items": [
+  {
+   "id": "zheng2026effects",
+   "slack_ts": "1796677500.274629",
+   "shared_on": "2026-12-07",
+   "shared_by": "tor",
+   "n_comments": 0,
+   "reactions": [
+    {
+     "name": "👍",
+     "count": 1
+    }
+   ],
+   "url": "https://link.springer.com/article/10.1186/s12877-026-08425-3",
+   "doi": "10.1186/s12877-026-08425-3",
+   "title": "The effects of high-definition transcranial direct current stimulation on pain, balance, and functional mobility in older adults with chronic low back pain: a randomized controlled trial",
+   "abstract": null,
+   "authors": [
+    "Zheng, D. K.",
+    "Chan, L. L.",
+    "Sun, Z.",
+    "Huang, F. F.",
+    "Chang, J. R.",
+    "Lin, L. G.",
+    "Wang, X.",
+    "Fu, S. N.",
+    "Kranz, G. S.",
+    "Lord, S. R.",
+    "Wong, A. Y."
+   ],
+   "journal": "BMC Geriatrics",
+   "year": 2026,
+   "pdf_url": null,
+   "type": "journal-article",
+   "oa_url": "https://doi.org/10.1186/s12877-026-08425-3",
+   "publisher_url": "https://doi.org/10.1186/s12877-026-08425-3",
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1796677500274629",
+   "kind": "paper",
+   "tags": {
+    "topic": [
+     "chronic_pain",
+     "pain"
+    ],
+    "approach": [
+     "tdcs",
+     "brain_stimulation",
+     "behavioral"
+    ],
+    "type": [
+     "empirical"
+    ]
+   },
+   "summary": "A randomized controlled trial examined whether high-definition transcranial direct current stimulation improved pain, balance, and functional mobility in older adults with chronic low back pain.",
+   "key_finding": null,
+   "free_keywords": [
+    "HD-tDCS",
+    "older adults",
+    "low back pain",
+    "balance",
+    "functional mobility",
+    "RCT"
+   ],
+   "classification": {
+    "taxonomy_version": "1.1.0",
+    "prompt_version": "1.2.0",
+    "model": "anthropic:claude-sonnet-5",
+    "input_mode": "title_only",
+    "confidence": 0.5,
+    "notes": "Only title available; no abstract or full text, so details of effects and brain targets are inferred.",
+    "classified_at": "2026-12-07T23:50:01Z",
+    "usage": {
+     "input_tokens": 145,
+     "cache_read_input_tokens": 4224,
+     "cache_creation_input_tokens": 0,
+     "output_tokens": 207,
+     "cost_usd": 0.0032
+    }
+   }
+  },
+  {
+   "id": "moser2026precision",
+   "slack_ts": "1796659857.953129",
+   "shared_on": "2026-12-07",
+   "shared_by": "Byeol",
+   "n_comments": 0,
+   "reactions": [
+    {
+     "name": "👀",
+     "count": 2
+    }
+   ],
+   "url": "https://www.nature.com/articles/s41467-026-79367-y",
+   "doi": "10.1038/s41467-026-79367-y",
+   "title": "Precision functional imaging in infants using multi-echo fMRI at 7T",
+   "abstract": "Personalized functional brain developmental trajectories can be studied with Precision Functional Mapping (PFM). In this work we demonstrate the utility of high-field 7T MRI compared to 3T MRI for facilitating PFM in infants. We showcase data from multi-echo fMRI acquisitions in the same infants at both 7T and 3T and demonstrate that 7T imaging in infants is safe and feasible with our subject-specific safety workflow. Moreover, we demonstrate that the use of a higher magnetic field strength affords a spatial resolution more appropriately matched to infants&#8217; smaller brain sizes, yielding notable improvements in data quality, especially for PFM. The increase in both spatial precision and reliability also suggests that 7T MRI can reduce the amount of data required for PFM. Last, we show how ultra-high field imaging can help us study functional brain development during this developmental window, making 7T MRI a promising avenue for developmental cognitive neuroscience. Leveraging 7T for infant fMRI can achieve a spatial resolution more appropriately matched to infants&#8217; small head sizes, improving data quality and reliability, thereby facilitating precision functional mapping in early development.",
+   "authors": [
+    "Moser, J.",
+    "Sadeghi-Tarakameh, A.",
+    "Ramirez, J. S. B.",
+    "Madison, T. J.",
+    "Hantzsch, L.",
+    "Weldon, K. B.",
+    "Pham, H. H. N.",
+    "Lundquist, J. T.",
+    "Sung, S.",
+    "Ukpong, I.",
+    "Drexler, E.",
+    "Labonte, A. K.",
+    "Auerbach, E. J.",
+    "Adriany, G.",
+    "Sylvester, C. M.",
+    "Nelson, S. M.",
+    "Eryaman, Y.",
+    "Elison, J. T.",
+    "Fair, D. A.",
+    "Yacoub, E."
+   ],
+   "journal": "Nature Communications",
+   "year": 2026,
+   "pdf_url": "https://www.nature.com/articles/s41467-026-79367-y.pdf",
+   "type": "journal-article",
+   "oa_url": "https://www.nature.com/articles/s41467-026-79367-y_reference.pdf",
+   "publisher_url": "https://doi.org/10.1038/s41467-026-79367-y",
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1796659857953129",
+   "kind": "paper",
+   "tags": {
+    "topic": [
+     "perception"
+    ],
+    "approach": [
+     "fmri",
+     "neuroimaging_methods",
+     "other_imaging"
+    ],
+    "type": [
+     "methods"
+    ]
+   },
+   "summary": "This study demonstrated that 7T multi-echo fMRI in infants is safe and feasible, improving spatial resolution, data quality, and reliability for precision functional mapping compared to 3T.",
+   "key_finding": "7T MRI provided better spatial precision and reliability than 3T for infant precision functional mapping, potentially reducing the amount of data needed.",
+   "free_keywords": [
+    "precision functional mapping",
+    "infant neuroimaging",
+    "7T MRI",
+    "multi-echo fMRI",
+    "developmental cognitive neuroscience",
+    "head size",
+    "ultra-high field imaging"
+   ],
+   "classification": {
+    "taxonomy_version": "1.1.0",
+    "prompt_version": "1.2.0",
+    "model": "anthropic:claude-sonnet-5",
+    "input_mode": "abstract",
+    "confidence": 0.75,
+    "notes": "Only abstract available; classified as methods paper focused on imaging technique development.",
+    "classified_at": "2026-12-07T23:49:58Z",
+    "usage": {
+     "input_tokens": 495,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 4224,
+     "output_tokens": 279,
+     "cost_usd": 0.01434
+    }
+   }
+  },
+  {
+   "id": "shared2026shibboleth",
+   "slack_ts": "1796657435.997429",
+   "shared_on": "2026-12-07",
+   "shared_by": "tor",
+   "n_comments": 0,
+   "reactions": [
+    {
+     "name": "👍",
+     "count": 2
+    }
+   ],
+   "url": "https://www-sciencedirect-com.dartmouth.idm.oclc.org/science/article/pii/S0006322325013150",
+   "doi": null,
+   "title": "Shibboleth Authentication Request",
+   "abstract": null,
+   "authors": [],
+   "journal": "",
+   "year": null,
+   "pdf_url": null,
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1796657435997429",
+   "kind": "link"
+  },
+  {
+   "id": "shared2026microarray",
+   "slack_ts": "1796657435.997429",
+   "shared_on": "2026-12-07",
+   "shared_by": "tor",
+   "n_comments": 0,
+   "reactions": [
+    {
+     "name": "👍",
+     "count": 2
+    }
+   ],
+   "url": "https://human.brain-map.org/",
+   "doi": null,
+   "title": "Microarray Data :: Allen Brain Atlas: Human Brain",
+   "abstract": null,
+   "authors": [],
+   "journal": "",
+   "year": null,
+   "pdf_url": null,
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1796657435997429",
+   "kind": "link"
+  },
+  {
+   "id": "shared2026shibbolethb",
+   "slack_ts": "1796657435.997429",
+   "shared_on": "2026-12-07",
+   "shared_by": "tor",
+   "n_comments": 0,
+   "reactions": [
+    {
+     "name": "👍",
+     "count": 2
+    }
+   ],
+   "url": "https://www-sciencedirect-com.dartmouth.idm.oclc.org/science/article/pii/S0006322325013150#bib126",
+   "doi": null,
+   "title": "Shibboleth Authentication Request",
+   "abstract": null,
+   "authors": [],
+   "journal": "",
+   "year": null,
+   "pdf_url": null,
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1796657435997429",
+   "kind": "link"
+  },
+  {
+   "id": "shared2026xingyu",
+   "slack_ts": "1796591888.986799",
+   "shared_on": "2026-12-06",
+   "shared_by": "Li-Bo Zhang",
+   "n_comments": 0,
+   "reactions": [],
+   "url": "https://adahime.github.io/",
+   "doi": null,
+   "title": "Xingyu Zhang — SciAudit &amp; Flagship Research Integrity Registers",
+   "abstract": "Independent computational reproducibility and statistical auditing by Xingyu Zhang (ORCID: 0009-0005-6181-7465). Deterministic static analysis and manually verified Version-of-Record error registers across Nature, Science, Cell, NEJM, The Lancet, JAMA, and The BMJ.",
+   "authors": [],
+   "journal": "adahime.github.io",
+   "year": null,
+   "pdf_url": null,
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1796591888986799",
+   "kind": "link"
+  },
   {
    "id": "abdulla2026stability",
    "slack_ts": "1796318052.163909",
