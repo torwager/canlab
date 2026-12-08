@@ -1,7 +1,94 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "channel": null,
  "items": [
+  {
+   "id": "shared2026httpswwwmedrxivorgcontentvc",
+   "slack_ts": "1796706402.020449",
+   "shared_on": "2026-12-08",
+   "shared_by": "Amin",
+   "n_comments": 0,
+   "reactions": [
+    {
+     "name": "👍",
+     "count": 1
+    }
+   ],
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.05.26369693v1",
+   "doi": "10.64898/2026.12.05.26369693",
+   "title": "Non-invasive ultrasound modulation of the somato-cognitive action network reduces chronic pain",
+   "abstract": "While somatosensory brain areas have served as canonical pain neuromodulation targets, recent findings have implicated the somato-cognitive action network (SCAN) within the primary motor cortex and the interconnected centromedian thalamic nucleus (CM) as a central circuit for action-related pain regulation. Using low intensity focused ultrasound (LIFU) and precision functional mapping (PFM), we targeted the SCAN-defined CM, which produced significantly faster and greater reduction in chronic pain intensity than stimulation of the ventroposterolateral (VPL) nucleus (n = 29). Benefits were relatively greater for nociceptive pain and shorter chronic pain duration (<25 years). Electroencephalography after CM stimulation revealed decreased frontal delta power serving as a potential biomarker of CM engagement. fMRI precision functional mapping demonstrated that pain relief closely tracked network-level changes, including reversible increases in CM connectivity to inter- effector SCAN regions. LIFU of the thalamus CM nucleus reduced chronic pain for up to four days, likely mediated by SCAN, providing new functionally defined targets for neuromodulation pain therapies.\n\nOne Sentence SummaryFocused ultrasound modulation of the CM results in multi-day relief from chronic pain, likely by strengthening its functional connectivity to the somato-cognitive action network (SCAN).",
+   "authors": [
+    "Attalla, G.",
+    "Ramirez, J. S. B.",
+    "Dadgar-Kiani, E.",
+    "Weldon, K.",
+    "Hattab, T.",
+    "Caulfield, K.",
+    "Antonucci, M. U.",
+    "McTeague, L.",
+    "Brevde, A.",
+    "Strohman, A.",
+    "Legon, W.",
+    "Meads, K.",
+    "Mahadevan, R.",
+    "Patel, K.",
+    "Nardos, R.",
+    "Gordon, E.",
+    "Herman, A.",
+    "Darrow, D.",
+    "Miranda-Dominguez, O.",
+    "Tarakci, E.",
+    "Krystal, A.",
+    "Fan, J.",
+    "Sugrue, L.",
+    "Nelson, S. M.",
+    "Shirvalkar, P.",
+    "Dosenbach, N. U. F.",
+    "Fair, D. A.",
+    "Murphy, K. R."
+   ],
+   "journal": "medRxiv",
+   "year": 2026,
+   "pdf_url": null,
+   "publisher_url": "https://doi.org/10.64898/2026.12.05.26369693v1",
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1796706402020449",
+   "kind": "paper",
+   "tags": {
+    "topic": [
+     "chronic_pain",
+     "pain"
+    ],
+    "approach": [
+     "fmri",
+     "brain_stimulation",
+     "psychophysiology",
+     "neuromarker"
+    ],
+    "type": [
+     "empirical"
+    ]
+   },
+   "summary": "",
+   "key_finding": null,
+   "free_keywords": [],
+   "classification": {
+    "taxonomy_version": "1.1.0",
+    "prompt_version": "1.2.0",
+    "model": "anthropic:claude-sonnet-5",
+    "input_mode": "abstract",
+    "confidence": 0.5,
+    "notes": null,
+    "classified_at": "2026-12-08T21:57:13Z",
+    "usage": {
+     "input_tokens": 587,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 4224,
+     "output_tokens": 112,
+     "cost_usd": 0.01285
+    }
+   }
+  },
   {
    "id": "zheng2026effects",
    "slack_ts": "1796677500.274629",
