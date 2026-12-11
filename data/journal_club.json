@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "channel": null,
  "items": [
+  {
+   "id": "shared2026researchgate",
+   "slack_ts": "1796865089.767789",
+   "shared_on": "2026-12-10",
+   "shared_by": "Li-Bo Zhang",
+   "n_comments": 5,
+   "reactions": [],
+   "url": "https://www.researchgate.net/publication/418991744_Is_the_neural_manifold_a_work_of_fiction",
+   "doi": null,
+   "title": "ResearchGate - Temporarily Unavailable",
+   "abstract": null,
+   "authors": [],
+   "journal": "",
+   "year": null,
+   "pdf_url": null,
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1796865089767789",
+   "kind": "paper",
+   "tags": {
+    "topic": [],
+    "approach": [],
+    "type": [
+     "empirical"
+    ]
+   },
+   "summary": "This entry corresponds to a ResearchGate page that was temporarily unavailable, providing no usable title, abstract, or content for analysis.",
+   "key_finding": null,
+   "free_keywords": [
+    "unavailable",
+    "placeholder",
+    "error page"
+   ],
+   "classification": {
+    "taxonomy_version": "1.1.0",
+    "prompt_version": "1.2.0",
+    "model": "anthropic:claude-sonnet-5",
+    "input_mode": "title_only",
+    "confidence": 0.0,
+    "notes": "No substantive content available to tag; placeholder entry only.",
+    "classified_at": "2026-12-11T03:27:40Z",
+    "usage": {
+     "input_tokens": 100,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 4224,
+     "output_tokens": 142,
+     "cost_usd": 0.01218
+    }
+   }
+  },
   {
    "id": "shared2026httpswwwmedrxivorgcontentvc",
    "slack_ts": "1796706402.020449",
