@@ -1,7 +1,476 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "channel": null,
  "items": [
+  {
+   "id": "scarlatti2026restingstate",
+   "slack_ts": "1797034927.828399",
+   "shared_on": "2026-12-12",
+   "shared_by": "Xiaomin",
+   "n_comments": 0,
+   "reactions": [],
+   "url": "https://www.science.org/doi/10.1126/sciadv.aec7369",
+   "doi": "10.1126/sciadv.aec7369",
+   "title": "Resting-state neural archetypes link specific cognitive strategies to chronic pain",
+   "abstract": "Chronic pain is a leading cause of disability, yet the neural-cognitive mechanisms underlying its persistence remain unclear. We hypothesized that chronic pain represents maladaptive anchoring to extreme neural configurations, or archetypes, optimized for specific cognitive strategies. Using a longitudinal sample from the general population ( n = 892), we identified three functional resting-state archetypes. Longitudinal tracking suggested that these act as dynamic state attractors, allowing the adapted brain to maintain a dynamic equilibrium by navigating between them. We then projected cross-sectional data from individuals with subacute back pain ( n = 76), chronic back pain ( n = 30), and treatment-resistant depression ( n = 24) into this space. The clinical pain samples mapped close to an archetype optimized for punishment learning and far from one optimized for conscientiousness and a third potentially linked to impulsivity. These archetypes were independently replicated within the pain samples. Our cross-sectional findings raise the hypothesis that pain persistence may represent a loss of systemic fluidity, potentially anchoring individuals in a state that promotes harm avoidance.",
+   "authors": [
+    "Scarlatti, F.",
+    "Dormegny-Jeanjean, L.",
+    "Schefzik, R.",
+    "Banaschewski, T.",
+    "Bokde, A. L. W.",
+    "Brühl, R.",
+    "Desrivières, S.",
+    "Garavan, H.",
+    "Gowland, P.",
+    "Grigis, A.",
+    "Heinz, A.",
+    "Martinot, J.",
+    "Martinot, M. P.",
+    "Artiges, E.",
+    "Orfanos, D. P.",
+    "Poustka, L.",
+    "Smolka, M. N.",
+    "Hohmann, S.",
+    "Holz, N.",
+    "Vaidya, N.",
+    "Walter, H.",
+    "Whelan, R.",
+    "Schumann, G.",
+    "Nees, F.",
+    "Schwarz, E.",
+    "Löffler, M.",
+    "Foucher, J. R.",
+    "Flor, H."
+   ],
+   "journal": "Science Advances",
+   "year": 2026,
+   "pdf_url": null,
+   "type": "journal-article",
+   "pmid": "43124179",
+   "pmcid": "PMC13826970",
+   "oa_url": "https://www.science.org/doi/pdf/10.1126/sciadv.aec7369?download=true",
+   "publisher_url": "https://doi.org/10.1126/sciadv.aec7369",
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1797034927828399",
+   "kind": "paper",
+   "tags": {
+    "topic": [
+     "chronic_pain",
+     "pain",
+     "cognitive_control",
+     "clinical"
+    ],
+    "approach": [
+     "fmri",
+     "machine_learning",
+     "computational_model",
+     "mega_analysis"
+    ],
+    "type": [
+     "empirical"
+    ]
+   },
+   "summary": "",
+   "key_finding": null,
+   "free_keywords": [],
+   "classification": {
+    "taxonomy_version": "1.1.0",
+    "prompt_version": "1.2.0",
+    "model": "anthropic:claude-sonnet-5",
+    "input_mode": "abstract",
+    "confidence": 0,
+    "notes": null,
+    "classified_at": "2026-12-12T03:23:43Z",
+    "usage": {
+     "input_tokens": 489,
+     "cache_read_input_tokens": 4224,
+     "cache_creation_input_tokens": 0,
+     "output_tokens": 116,
+     "cost_usd": 0.00298
+    }
+   }
+  },
+  {
+   "id": "guo2025time",
+   "slack_ts": "1797029038.837809",
+   "shared_on": "2026-12-11",
+   "shared_by": "Zhaoxing",
+   "n_comments": 0,
+   "reactions": [],
+   "url": "https://doi.org/10.1523/JNEUROSCI.1570-24.2025",
+   "doi": "10.1523/jneurosci.1570-24.2025",
+   "title": "Time Persistence of the FMRI Resting-State Functional Brain Networks",
+   "abstract": "Time persistence is a fundamental property of many complex physical and biological systems; thus understanding the phenomenon in the brain is of high importance. Time persistence has been explored at the level of stand-alone neural time-series, but since the brain functions as an interconnected network, it is essential to examine time persistence at the network level. Changes in resting-state networks have been previously investigated using both dynamic (i.e., examining connectivity states) and static functional connectivity (i.e., test–retest reliability), but no systematic investigation of the time persistence as a network was conducted, particularly across different timescales (i.e., seconds, minutes, dozens of seconds, days) and different brain subnetworks. Additionally, individual differences in network time persistence have not been explored. Here, we devised a new framework to estimate network time persistence at both the link (i.e., connection) and node levels. In a comprehensive series analysis of three functional MRI resting-state datasets including both sexes, we established that (1) the resting-state functional brain network becomes gradually less similar to itself for the gaps up to 23 min within the run and even less similar for the gap between the days; (2) network time persistence varies across functional networks, while the sensory networks are more persistent than nonsensory networks; (3) participants show stable individual characteristic persistence, which has a genetic component; and (4) individual characteristic persistence could be linked to behavioral performance. Overall, our detailed characterization of network time persistence sheds light on the potential role of time persistence in brain functioning and cognition.",
+   "authors": [
+    "Guo, S.",
+    "Levy, O.",
+    "Dvir, H.",
+    "Kang, R.",
+    "Li, D.",
+    "Havlin, S.",
+    "Axelrod, V."
+   ],
+   "journal": "The Journal of Neuroscience",
+   "year": 2025,
+   "pdf_url": null,
+   "type": "journal-article",
+   "pmid": "39880677",
+   "pmcid": "PMC11925003",
+   "oa_url": "https://doi.org/10.1523/jneurosci.1570-24.2025",
+   "publisher_url": "https://doi.org/10.1523/jneurosci.1570-24.2025",
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1797029038837809",
+   "kind": "paper",
+   "tags": {
+    "topic": [
+     "cognitive_control",
+     "perception"
+    ],
+    "approach": [
+     "fmri",
+     "neuroimaging_methods",
+     "genetics",
+     "machine_learning"
+    ],
+    "type": [
+     "empirical"
+    ]
+   },
+   "summary": "The authors developed a framework to quantify time persistence of resting-state functional brain networks across multiple timescales and datasets, finding sensory networks more persistent than nonsensory ones, stable individual differences with a genetic component, and links to behavior.",
+   "key_finding": "Network time persistence declines gradually within runs and across days, varies by network type (sensory>nonsensory), shows heritable individual stability, and relates to behavioral performance.",
+   "free_keywords": [
+    "resting-state fMRI",
+    "functional connectivity dynamics",
+    "test-retest reliability",
+    "heritability",
+    "individual differences",
+    "timescales"
+   ],
+   "classification": {
+    "taxonomy_version": "1.1.0",
+    "prompt_version": "1.2.0",
+    "model": "anthropic:claude-sonnet-5",
+    "input_mode": "abstract",
+    "confidence": 0.6,
+    "notes": "Approach tag array had a typo key fixed; ensure correct key 'type'.",
+    "classified_at": "2026-12-12T03:23:42Z",
+    "usage": {
+     "input_tokens": 594,
+     "cache_read_input_tokens": 4224,
+     "cache_creation_input_tokens": 0,
+     "output_tokens": 301,
+     "cost_usd": 0.00504
+    }
+   }
+  },
+  {
+   "id": "schoonover2021representational",
+   "slack_ts": "1797024813.275549",
+   "shared_on": "2026-12-11",
+   "shared_by": "Vivek Sagar",
+   "n_comments": 0,
+   "reactions": [],
+   "url": "https://www.nature.com/articles/s41586-021-03628-7",
+   "doi": "10.1038/s41586-021-03628-7",
+   "title": "Representational drift in primary olfactory cortex",
+   "abstract": "Perceptual constancy requires the brain to maintain a stable representation of sensory input. In the olfactory system, activity in primary olfactory cortex (piriform cortex) is thought to determine odour identity1&#8211;5. Here we present the results of electrophysiological recordings of single units maintained over weeks to examine the stability of odour-evoked responses in mouse piriform cortex. Although activity in piriform cortex could be used to discriminate between odorants at any moment in time, odour-evoked responses drifted over periods of days to weeks. The performance of a linear classifier trained on the first recording day approached chance levels after 32&amp;nbsp;days. Fear conditioning did not stabilize odour-evoked responses. Daily exposure to the same odorant slowed the rate of drift, but when exposure was halted the rate increased again. This demonstration of continuous drift poses the question of the role of piriform cortex in odour perception. This instability might reflect the unstructured connectivity of piriform cortex6&#8211;12, and may be a property of other unstructured cortices. All odours elicit a unique pattern of neuronal activity in primary olfactory cortex but these patterns drift over time, posing a problem for the perceptual constancy of odours.",
+   "authors": [
+    "Schoonover, C. E.",
+    "Ohashi, S. N.",
+    "Axel, R.",
+    "Fink, A. J. P."
+   ],
+   "journal": "Nature",
+   "year": 2021,
+   "pdf_url": "https://www.nature.com/articles/s41586-021-03628-7.pdf",
+   "type": "journal-article",
+   "pmid": "34108681",
+   "pmcid": null,
+   "oa_url": "https://doi.org/10.1101/2020.09.24.312132",
+   "publisher_url": "https://doi.org/10.1038/s41586-021-03628-7",
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1797024813275549",
+   "kind": "paper",
+   "tags": {
+    "topic": [
+     "perception"
+    ],
+    "approach": [
+     "machine_learning",
+     "psychophysiology"
+    ],
+    "type": [
+     "empirical"
+    ]
+   },
+   "summary": "Researchers recorded single units in mouse piriform cortex over weeks and found that odour-evoked neural representations drifted substantially despite stable odour discrimination ability.",
+   "key_finding": "A linear classifier trained on day-one activity patterns dropped to near chance performance after 32 days, revealing continuous representational drift in piriform cortex unaffected by fear conditioning.",
+   "free_keywords": [
+    "piriform cortex",
+    "olfaction",
+    "representational drift",
+    "electrophysiology",
+    "mouse",
+    "single-unit recording"
+   ],
+   "classification": {
+    "taxonomy_version": "1.1.0",
+    "prompt_version": "1.2.0",
+    "model": "anthropic:claude-sonnet-5",
+    "input_mode": "abstract",
+    "confidence": 0.55,
+    "notes": "This paper is outside CANlab's typical human neuroimaging/pain/emotion focus; tags are approximate given limited abstract-only information and mismatch with controlled vocabulary designed for human affective neuroscience.",
+    "classified_at": "2026-12-12T03:23:38Z",
+    "usage": {
+     "input_tokens": 493,
+     "cache_read_input_tokens": 4224,
+     "cache_creation_input_tokens": 0,
+     "output_tokens": 544,
+     "cost_usd": 0.00727
+    }
+   }
+  },
+  {
+   "id": "schmidt2021humanspecific",
+   "slack_ts": "1797022322.475169",
+   "shared_on": "2026-12-11",
+   "shared_by": "Zhaoxing",
+   "n_comments": 0,
+   "reactions": [],
+   "url": "https://doi.org/10.1038/s41586-021-04039-4",
+   "doi": "10.1038/s41586-021-04039-4",
+   "title": "A human-specific modifier of cortical connectivity and circuit function",
+   "abstract": "The cognitive abilities that characterize humans are thought to emerge from unique features of the cortical circuit architecture of the human brain, which include increased cortico-cortical connectivity. However, the evolutionary origin of these changes in connectivity and how they affected cortical circuit function and behaviour are currently unknown. The human-specific gene duplication SRGAP2C emerged in the ancestral genome of the Homo lineage before the major phase of increase in brain size1,2. SRGAP2C expression in mice increases the density of excitatory and inhibitory synapses received by layer 2/3 pyramidal neurons (PNs)3-5. Here we show that the increased number of excitatory synapses received by layer 2/3 PNs induced by SRGAP2C expression originates from a specific increase in local and long-range cortico-cortical connections. Mice humanized for SRGAP2C expression in all cortical PNs displayed a shift in the fraction of layer 2/3 PNs activated by sensory stimulation and an enhanced ability to learn a cortex-dependent sensory-discrimination task. Computational modelling revealed that the increased layer 4 to layer 2/3 connectivity induced by SRGAP2C expression explains some of the key changes in sensory coding properties. These results suggest that the emergence of SRGAP2C at the birth of the Homo lineage contributed to the evolution of specific structural and functional features of cortical circuits in the human cortex.",
+   "authors": [
+    "Schmidt, E. R. E.",
+    "Zhao, H. T.",
+    "Park, J. M.",
+    "Dipoppa, M.",
+    "Monsalve-Mercado, M. M.",
+    "Dahan, J. B.",
+    "Rodgers, C. C.",
+    "Lejeune, A.",
+    "Hillman, E. M. C.",
+    "Miller, K. D.",
+    "Bruno, R. M.",
+    "Polleux, F."
+   ],
+   "journal": "Nature",
+   "year": 2021,
+   "pdf_url": null,
+   "type": "journal-article",
+   "pmid": "34707291",
+   "pmcid": "PMC9161439",
+   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9161439/",
+   "publisher_url": "https://doi.org/10.1038/s41586-021-04039-4",
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1797022322475169",
+   "kind": "paper",
+   "tags": {
+    "topic": [
+     "perception",
+     "cognitive_control"
+    ],
+    "approach": [
+     "genetics",
+     "computational_model",
+     "behavioral"
+    ],
+    "type": [
+     "empirical"
+    ]
+   },
+   "summary": "Researchers showed that the human-specific gene duplication SRGAP2C increases cortico-cortical synaptic connectivity in mouse layer 2/3 pyramidal neurons, altering sensory coding and improving sensory-discrimination learning.",
+   "key_finding": "SRGAP2C expression increased layer 4 to layer 2/3 connectivity, shifted sensory-evoked activation patterns, and enhanced mice's ability to learn a cortex-dependent sensory-discrimination task.",
+   "free_keywords": [
+    "SRGAP2C",
+    "cortical evolution",
+    "synaptic connectivity",
+    "pyramidal neurons",
+    "sensory discrimination learning",
+    "mouse model",
+    "human brain evolution"
+   ],
+   "classification": {
+    "taxonomy_version": "1.1.0",
+    "prompt_version": "1.2.0",
+    "model": "anthropic:claude-sonnet-5",
+    "input_mode": "abstract",
+    "confidence": 0.4,
+    "notes": "This paper falls outside CANlab's typical affective/cognitive neuroscience focus; tags are approximate best fits from a mismatched vocabulary.",
+    "classified_at": "2026-12-12T03:23:28Z",
+    "usage": {
+     "input_tokens": 573,
+     "cache_read_input_tokens": 4224,
+     "cache_creation_input_tokens": 0,
+     "output_tokens": 497,
+     "cost_usd": 0.00696
+    }
+   }
+  },
+  {
+   "id": "diazsalazar2026humanspecific",
+   "slack_ts": "1797022322.475169",
+   "shared_on": "2026-12-11",
+   "shared_by": "Zhaoxing",
+   "n_comments": 0,
+   "reactions": [],
+   "url": "https://doi.org/10.1016/j.neuron.2026.07.007",
+   "doi": "10.1016/j.neuron.2026.07.007",
+   "title": "Human-specific SRGAP2 paralogs synchronize neotenic microglial maturation and synaptic development",
+   "abstract": "The human brain is distinguished by unusually prolonged developmental timing, yet the genetic mechanisms coordinating this neoteny across cell types remain incompletely understood. Here, we show that human cortical microglia undergo neotenic structural and transcriptional maturation relative to mouse microglia. We identify SRGAP2B/C, human-specific paralogs of the ancestral SRGAP2A, as the only human-specific gene duplications expressed in human microglia. Using xenotransplantation of human induced pluripotent stem cell (hiPSC)-derived microglia and mouse genetic models, we demonstrate that human-specific SRGAP2B/C, previously shown to reduce SRGAP2A protein abundance, are both necessary and sufficient to induce neotenic structural microglial maturation. Our results reveal that neotenic microglial maturation modifies the timing of synaptic development, linking microglial developmental programs to the timing of circuit formation. Together with previous evidence for neuronal SRGAP2A function, our results suggest that the human-specific SRGAP2B/C paralogs coordinated the emergence of neotenic synaptic development by acting in both neurons and microglia during human brain evolution.",
+   "authors": [
+    "Diaz-Salazar, C.",
+    "Kim, J.",
+    "Krzisch, M.",
+    "Yoo, J.",
+    "Nano, P. R.",
+    "Bhaduri, A.",
+    "Jaenisch, R.",
+    "Paredes, M.",
+    "Polleux, F."
+   ],
+   "journal": "Neuron",
+   "year": 2026,
+   "pdf_url": null,
+   "type": "journal-article",
+   "pmid": "42520792",
+   "pmcid": "PMC13426080",
+   "oa_url": "https://doi.org/10.1016/j.neuron.2026.07.007",
+   "publisher_url": "https://doi.org/10.1016/j.neuron.2026.07.007",
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1797022322475169",
+   "kind": "paper",
+   "tags": {
+    "topic": [
+     "brain_body"
+    ],
+    "approach": [
+     "genetics"
+    ],
+    "type": [
+     "empirical"
+    ]
+   },
+   "summary": "The authors showed that human-specific SRGAP2B/C gene paralogs drive neotenic (delayed) maturation of microglia, linking this to slower timing of synaptic development in the human brain.",
+   "key_finding": "SRGAP2B/C, which reduce SRGAP2A protein levels, were necessary and sufficient to induce neotenic structural microglial maturation in xenotransplantation and mouse genetic models, delaying synaptic development.",
+   "free_keywords": [
+    "microglia",
+    "SRGAP2",
+    "neoteny",
+    "xenotransplantation",
+    "iPSC-derived microglia",
+    "brain evolution",
+    "synaptic pruning"
+   ],
+   "classification": {
+    "taxonomy_version": "1.1.0",
+    "prompt_version": "1.2.0",
+    "model": "anthropic:claude-sonnet-5",
+    "input_mode": "abstract",
+    "confidence": 0.55,
+    "notes": "This paper is outside CANlab's typical affective/cognitive neuroscience focus; it is a developmental neuroscience/genetics study, tagged loosely under brain_body given microglial/physiological mechanisms.",
+    "classified_at": "2026-12-12T03:23:32Z",
+    "usage": {
+     "input_tokens": 512,
+     "cache_read_input_tokens": 4224,
+     "cache_creation_input_tokens": 0,
+     "output_tokens": 333,
+     "cost_usd": 0.0052
+    }
+   }
+  },
+  {
+   "id": "wang2026towards",
+   "slack_ts": "1797021047.896399",
+   "shared_on": "2026-12-11",
+   "shared_by": "Vivek Sagar",
+   "n_comments": 0,
+   "reactions": [
+    {
+     "name": "👍",
+     "count": 3
+    }
+   ],
+   "url": "https://www.nature.com/articles/s41551-026-01666-y",
+   "doi": "10.1038/s41551-026-01666-y",
+   "title": "Towards a general-purpose foundation model for functional MRI analysis",
+   "abstract": "Functional magnetic resonance imaging (fMRI) is crucial for studying brain function and diagnosing neurological disorders. However, existing analysis methods suffer from reproducibility and transferability challenges due to complex preprocessing pipelines and task-specific model designs. Here we introduce the Neuroimaging Foundation Model with Spatial&#8211;Temporal Optimized and Representation Modelling (NeuroSTORM), which learns generalizable representations directly from four-dimensional fMRI volumes and enables efficient transfer to diverse downstream applications. Specifically, NeuroSTORM is pretrained on 28.65 million fMRI frames from over 50,000 participants, spanning multiple centres and ages 5&#8211;100. It combines an efficient spatiotemporal modelling design and lightweight task adaptation to enable scalable pretraining and fast transfer to downstream applications. We show that NeuroSTORM consistently outperforms existing methods across five downstream tasks, including demographic prediction, phenotype prediction, disease diagnosis, re-identification and state classification. On two multihospital clinical cohorts with 17 diagnoses, NeuroSTORM achieves the best diagnosis performance while remaining predictive of psychological and cognitive phenotypes. These results suggest that NeuroSTORM could become a standardized foundation model for reproducible and transferable fMRI analysis. The Neuroimaging Foundation Model with Spatial&#8211;Temporal Optimized and Representation Modelling (NeuroSTORM) learns generalizable representations from 4D functional MRI volumes, enabling accurate performance on diverse tasks such as diagnosis and state classification.",
+   "authors": [
+    "Wang, C.",
+    "Jiang, Y.",
+    "Peng, Z.",
+    "Li, C.",
+    "Bang, C.",
+    "Zhao, L.",
+    "Fu, W.",
+    "Lv, J.",
+    "Sepulcre, J.",
+    "Yang, C.",
+    "He, L.",
+    "Liu, T.",
+    "Kong, X.",
+    "Li, Q.",
+    "Barron, D. S.",
+    "Qiu, A.",
+    "Hirschtick, R.",
+    "Kim, B.",
+    "Han, H.",
+    "Li, X.",
+    "Yuan, Y."
+   ],
+   "journal": "Nature Biomedical Engineering",
+   "year": 2026,
+   "pdf_url": "https://www.nature.com/articles/s41551-026-01666-y.pdf",
+   "type": "journal-article",
+   "pmid": "42026120",
+   "pmcid": null,
+   "oa_url": "https://www.researchsquare.com/article/rs-6728658/latest.pdf",
+   "publisher_url": "https://doi.org/10.1038/s41551-026-01666-y",
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1797021047896399",
+   "kind": "paper",
+   "tags": {
+    "topic": [
+     "clinical",
+     "cognitive_control"
+    ],
+    "approach": [
+     "fmri",
+     "machine_learning",
+     "ai_integration",
+     "mega_analysis",
+     "open_tools",
+     "neuroimaging_methods"
+    ],
+    "type": [
+     "methods"
+    ]
+   },
+   "summary": "The authors developed NeuroSTORM, a foundation model pretrained on 28.65 million fMRI frames from over 50,000 participants, which transfers efficiently to diverse downstream tasks including demographic prediction, phenotype prediction, and disease diagnosis.",
+   "key_finding": "NeuroSTORM outperformed existing methods on five downstream tasks and achieved the best diagnosis performance across 17 diagnoses in two multihospital clinical cohorts.",
+   "free_keywords": [
+    "foundation model",
+    "4D fMRI",
+    "spatiotemporal modeling",
+    "deep learning",
+    "transfer learning",
+    "multihospital cohort",
+    "disease diagnosis",
+    "re-identification"
+   ],
+   "classification": {
+    "taxonomy_version": "1.1.0",
+    "prompt_version": "1.2.0",
+    "model": "anthropic:claude-sonnet-5",
+    "input_mode": "abstract",
+    "confidence": 0.85,
+    "notes": "Abstract-only; large-scale pretrained deep learning model for fMRI, akin to a neuroimaging AI foundation model paper.",
+    "classified_at": "2026-12-12T03:23:23Z",
+    "usage": {
+     "input_tokens": 668,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 4224,
+     "output_tokens": 362,
+     "cost_usd": 0.01552
+    }
+   }
+  },
   {
    "id": "shared2026researchgate",
    "slack_ts": "1796865089.767789",
