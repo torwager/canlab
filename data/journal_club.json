@@ -1,7 +1,80 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "channel": null,
  "items": [
+  {
+   "id": "hong2026conceptual",
+   "slack_ts": "1797353033.266059",
+   "shared_on": "2026-12-15",
+   "shared_by": "Byeol",
+   "n_comments": 0,
+   "reactions": [
+    {
+     "name": "👍",
+     "count": 2
+    },
+    {
+     "name": "👍🏽",
+     "count": 1
+    }
+   ],
+   "url": "https://www.nature.com/articles/s41583-026-01108-3",
+   "doi": "10.1038/s41583-026-01108-3",
+   "title": "A conceptual framework for empathy",
+   "abstract": "Empathy &#8212; the capacity to share another individual&#8217;s affective, sensory or physiological state or to understand another&#8217;s experience or perspective &#8212; encompasses multiple processes that shape social interactions. Advances in rodent behavioural paradigms and circuit-level tools have enabled mechanistic investigation of specific components&amp;nbsp;of empathy, particularly affective state sharing. However, interpreting these findings requires distinguishing the processes under study from the measures used to infer them. Here we propose a framework that distinguishes three levels of analysis: what is shared or represented (form), how it is expressed and measured (manifestation) and how it is implemented (mechanism). Form encompasses motor, physiological and emotional states, as well as cognitive representations, with potential overlap among these domains. Manifestations include neural activity, bodily changes, behaviour and task performance. Mechanism comprises the supporting circuits and neuromodulatory processes. These distinctions clarify what each paradigm measures, whether its findings support state correspondence rather than other socially regulated responses and how evidence can be compared across paradigms. We review neural circuits and neuromodulatory systems implicated in state sharing and prosocial behaviour, examining both overlapping involvement and specificity across tasks. The conceptual framework also distinguishes state sharing from prosocial action and highlights priorities for testing when shared states contribute to helping; how motor, physiological, emotional and cognitive domains interact; and how sharing extends from negative to positive affect. Progress in&amp;nbsp;elucidating empathy&#8217;s implementation has outpaced the conceptual vocabulary used to describe it. In this Review, Hong and Smith distinguish affective state sharing from prosocial behaviour, elaborating a conceptual framework that describes what is shared or represented, how state correspondence is expressed and measured and the neural mechanisms that implement the correspondence.",
+   "authors": [
+    "Hong, W.",
+    "Smith, M. L."
+   ],
+   "journal": "Nature Reviews Neuroscience",
+   "year": 2026,
+   "pdf_url": "https://www.nature.com/articles/s41583-026-01108-3.pdf",
+   "type": "journal-article",
+   "pmid": "43187719",
+   "pmcid": null,
+   "publisher_url": "https://doi.org/10.1038/s41583-026-01108-3",
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1797353033266059",
+   "kind": "paper",
+   "tags": {
+    "topic": [
+     "empathy",
+     "social",
+     "emotion"
+    ],
+    "approach": [
+     "behavioral"
+    ],
+    "type": [
+     "review"
+    ]
+   },
+   "summary": "Proposed a conceptual framework distinguishing form, manifestation, and mechanism levels for analyzing empathy, reviewing neural circuits and neuromodulatory systems involved in state sharing versus prosocial behavior.",
+   "key_finding": null,
+   "free_keywords": [
+    "empathy framework",
+    "state sharing",
+    "prosocial behavior",
+    "rodent circuits",
+    "neuromodulation",
+    "affective sharing"
+   ],
+   "classification": {
+    "taxonomy_version": "1.1.0",
+    "prompt_version": "1.2.0",
+    "model": "anthropic:claude-sonnet-5",
+    "input_mode": "abstract",
+    "confidence": 0.85,
+    "notes": "No empirical data; abstract-only review paper proposing a theoretical framework.",
+    "classified_at": "2026-12-16T04:45:33Z",
+    "usage": {
+     "input_tokens": 734,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 4224,
+     "output_tokens": 218,
+     "cost_usd": 0.01421
+    }
+   }
+  },
   {
    "id": "scarlatti2026restingstate",
    "slack_ts": "1797034927.828399",
