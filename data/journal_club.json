@@ -1,7 +1,79 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "channel": null,
  "items": [
+  {
+   "id": "shared2026universal",
+   "slack_ts": "1797521227.623089",
+   "shared_on": "2026-12-17",
+   "shared_by": "Li-Bo Zhang",
+   "n_comments": 0,
+   "reactions": [],
+   "url": "https://aidemos.atmeta.com/universal-brain/blog/",
+   "doi": null,
+   "title": "Universal Brain Model",
+   "abstract": "A single AI model trained on 113,000 hours of EEG, MEG, intracranial, fMRI and fNIRS recordings, first on every device of NeuralBench.",
+   "authors": [],
+   "journal": "Meta FAIR",
+   "year": null,
+   "pdf_url": null,
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1797521227623089",
+   "kind": "link"
+  },
+  {
+   "id": "shared2026omnifmri",
+   "slack_ts": "1797459959.977319",
+   "shared_on": "2026-12-16",
+   "shared_by": "Vivek Sagar",
+   "n_comments": 0,
+   "reactions": [
+    {
+     "name": "👍",
+     "count": 1
+    },
+    {
+     "name": "👍🏽",
+     "count": 1
+    }
+   ],
+   "url": "https://proceedings.mlr.press/v306/wang26jv.html",
+   "doi": null,
+   "title": "Omni-fMRI: A Universal Atlas-Free fMRI Foundation Model",
+   "abstract": "Self-supervised fMRI foundation models have shown promising transfer performance, yet most rely on predefined region-level parcellations that discard fine-gr...",
+   "authors": [],
+   "journal": "PMLR",
+   "year": null,
+   "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26jv/wang26jv.pdf",
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1797459959977319",
+   "kind": "link"
+  },
+  {
+   "id": "shared2026makingb",
+   "slack_ts": "1797454391.478019",
+   "shared_on": "2026-12-16",
+   "shared_by": "tor",
+   "n_comments": 2,
+   "reactions": [
+    {
+     "name": "👍",
+     "count": 4
+    },
+    {
+     "name": "👍🏽",
+     "count": 1
+    }
+   ],
+   "url": "https://hal.science/hal-01547612",
+   "doi": null,
+   "title": "Making sure you&#39;re not a bot!",
+   "abstract": null,
+   "authors": [],
+   "journal": "",
+   "year": null,
+   "pdf_url": null,
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1797454391478019",
+   "kind": "link"
+  },
   {
    "id": "hong2026conceptual",
    "slack_ts": "1797353033.266059",
