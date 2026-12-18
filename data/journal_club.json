@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "channel": null,
  "items": [
+  {
+   "id": "shared2026science",
+   "slack_ts": "1797532874.209549",
+   "shared_on": "2026-12-17",
+   "shared_by": "Li-Bo Zhang",
+   "n_comments": 3,
+   "reactions": [],
+   "url": "https://scienceaudit.ai/",
+   "doi": null,
+   "title": "Link on scienceaudit.ai",
+   "abstract": "12,498 papers questioned in public in the last 30 days, 81 retracted or with an expression of concern. Reports by people, our own data checks and AI-check lists, in one place.",
+   "authors": [],
+   "journal": "Science Audit",
+   "year": null,
+   "pdf_url": null,
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1797532874209549",
+   "kind": "link",
+   "title_unresolved": true
+  },
   {
    "id": "shared2026universal",
    "slack_ts": "1797521227.623089",
