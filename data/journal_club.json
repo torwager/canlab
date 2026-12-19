@@ -1,7 +1,73 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "channel": null,
  "items": [
+  {
+   "id": "almani2026musim",
+   "slack_ts": "1797611127.335089",
+   "shared_on": "2026-12-18",
+   "shared_by": "Byeol",
+   "n_comments": 0,
+   "reactions": [
+    {
+     "name": "👍",
+     "count": 1
+    }
+   ],
+   "url": "https://www.nature.com/articles/s41592-026-03395-1",
+   "doi": "10.1038/s41592-026-03395-1",
+   "title": "muSim: a goal-driven framework for elucidating the neural control of movement through musculoskeletal modeling",
+   "abstract": "How does the motor cortex (MC) flexibly generate purposeful movements through a complex musculoskeletal system? Existing approaches to modeling the MC lack closed-loop interaction with musculoskeletal dynamics. We model the MC as a recurrent neural network (RNN) that produces muscle commands while receiving sensory feedback from anatomically accurate musculoskeletal models in physics engines, trained with deep reinforcement learning under neural and musculoskeletal constraints. Here we present muSim, a modular framework for integrating user-defined musculoskeletal models, training algorithms, tasks and constraints with analysis modules that quantify the alignment between the trained RNN and recorded neural data at the population and single-unit levels. The trained RNN accurately predicts MC activity recorded in rhesus macaques and mice during cycling and reaching, and generalizes to conditions outside the training range. Finally, perturbation modules probe how these dynamics enable flexible control of movement. Altogether, muSim offers a general, embodied platform for testing how sensory feedback leads to movement, linking behavior and neural dynamics within a single trainable model. muSim is a framework for modeling how the brain controls movement by simulating the motor cortex with a recurrent neural network driving a musculoskeletal model, trained using sensory feedback.",
+   "authors": [
+    "Almani, M. N.",
+    "Lazzari, J.",
+    "Saxena, S."
+   ],
+   "journal": "Nature Methods",
+   "year": 2026,
+   "pdf_url": "https://www.nature.com/articles/s41592-026-03395-1.pdf",
+   "type": "journal-article",
+   "pmid": "43206567",
+   "pmcid": null,
+   "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2024/02/17/2024.02.02.578628.full.pdf",
+   "publisher_url": "https://doi.org/10.1038/s41592-026-03395-1",
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1797611127335089",
+   "kind": "paper",
+   "tags": {
+    "topic": [
+     "cognitive_control",
+     "perception"
+    ],
+    "approach": [
+     "computational_model",
+     "ai_integration",
+     "machine_learning",
+     "open_tools"
+    ],
+    "type": [
+     "methods"
+    ]
+   },
+   "summary": "",
+   "key_finding": null,
+   "free_keywords": [],
+   "classification": {
+    "taxonomy_version": "1.1.0",
+    "prompt_version": "1.2.0",
+    "model": "anthropic:claude-sonnet-5",
+    "input_mode": "abstract",
+    "confidence": 0.5,
+    "notes": null,
+    "classified_at": "2026-12-19T15:28:56Z",
+    "usage": {
+     "input_tokens": 543,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 4224,
+     "output_tokens": 108,
+     "cost_usd": 0.01273
+    }
+   }
+  },
   {
    "id": "shared2026science",
    "slack_ts": "1797532874.209549",
