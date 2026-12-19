@@ -1,0 +1,11 @@
+{
+ "date": "2026-12-19",
+ "found": 1,
+ "new_candidates": 0,
+ "sources": {
+  "openalex": 0,
+  "pubmed": 1
+ },
+ "citations_refreshed": 53,
+ "seconds": 62
+}
