@@ -125,6 +125,89 @@
   "citations_refreshed": "2026-12-18"
  },
  {
+  "title": "Advanced machine learning does not overcome the limited prediction of between-individual differences in chronic pain from resting-state EEG",
+  "authors": [
+   "Bott, F. S.",
+   "Turgut, Ö.",
+   "Zebhauser, P. T.",
+   "Adhia, D. B.",
+   "Ashar, Y. K.",
+   "Day, M. A.",
+   "Granovsky, Y.",
+   "Jensen, M. P.",
+   "Wager, T. D.",
+   "Yarnitsky, D.",
+   "Rueckert, D.",
+   "Ploner, M."
+  ],
+  "year": 2026,
+  "journal": "Pain",
+  "status": "in press",
+  "kind": "article",
+  "preprint_doi": "10.64898/2026.03.06.26347785",
+  "links": [
+   {
+    "type": "preprint",
+    "label": "Preprint",
+    "url": "https://doi.org/10.64898/2026.03.06.26347785"
+   }
+  ],
+  "source": "manual (added by Neena)",
+  "authors_short": [
+   "Bott FS",
+   "Turgut Ö",
+   "Zebhauser PT",
+   "Adhia DB",
+   "Ashar YK",
+   "Day MA",
+   "Granovsky Y",
+   "Jensen MP",
+   "Wager TD",
+   "Yarnitsky D",
+   "Rueckert D",
+   "Ploner M"
+  ],
+  "id": "bott2026advanced",
+  "date_added": "2026-12-22",
+  "has_pdf": false,
+  "tags": {
+   "topic": [
+    "chronic_pain"
+   ],
+   "approach": [
+    "psychophysiology",
+    "mega_analysis",
+    "machine_learning",
+    "ai_integration",
+    "neuromarker"
+   ],
+   "type": [
+    "empirical"
+   ]
+  },
+  "summary": "Benchmarking nine modelling strategies, from conventional machine learning to deep learning, on resting-state EEG from 623 people with chronic pain showed that pain intensity was barely predictable, while age (a positive control) was decoded well.",
+  "key_finding": "Best cross-validated prediction of pain intensity was weak (r = 0.15, connectivity-based models), versus r = 0.53 for age, suggesting cross-sectional resting-state EEG holds little information about between-person pain differences.",
+  "free_keywords": [
+   "EEG",
+   "resting state",
+   "deep learning",
+   "pain intensity",
+   "biomarker",
+   "benchmark",
+   "connectivity"
+  ],
+  "classification": {
+   "taxonomy_version": "1.1.0",
+   "prompt_version": "1.2.0",
+   "model": "Claude Code (manual)",
+   "input_mode": "abstract",
+   "confidence": 0.75,
+   "notes": "Tagged from the medRxiv preprint abstract (no PDF); neuromarker per lab policy as a test of EEG biomarker validity.",
+   "classified_at": "2026-12-22T17:39:41Z"
+  },
+  "citation": "Bott, F. S., Turgut, Ö., Zebhauser, P. T., Adhia, D. B., Ashar, Y. K., Day, M. A., Granovsky, Y., Jensen, M. P., Wager, T. D., Yarnitsky, D., Rueckert, D., & Ploner, M. (in press). Advanced machine learning does not overcome the limited prediction of between-individual differences in chronic pain from resting-state EEG. Pain."
+ },
+ {
   "id": "dehghani2026transcranial",
   "title": "Transcranial direct current stimulation of primary motor cortex reduces thermal pain",
   "authors": [
