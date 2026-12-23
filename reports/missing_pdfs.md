@@ -1,11 +1,12 @@
 # Lab papers without a PDF on the site
 
-Updated 2026-12-22 by `pipeline/fetch_pdfs.py` (runs daily). 1 papers.
+Updated 2026-12-23 by `pipeline/fetch_pdfs.py` (runs daily). 2 papers.
 
 No open-access copy could be found for these. To add one: download the PDF from the publisher link (institutional access, e.g. on the Dartmouth VPN), save it as `site/pdf/<file name>` in the repository and push; the next daily run links it on the site. Author manuscripts go in `site/pdf/author_manuscripts/`.
 
 | Year | Paper | Publisher link | Save as |
 |---|---|---|---|
+| 2026 | Advanced machine learning does not overcome the limited prediction of between-individual differences in chroni | no DOI found | `bott2026advanced.pdf` |
 | 2015 | Placebo and activity in the central nervous system | no DOI found | `sprenger2015placebo.pdf` |
 
 ## Published papers whose PDF is a manuscript or preprint
