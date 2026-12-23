@@ -1376,6 +1376,12 @@
     "url": "https://www.sciencedirect.com/science/article/abs/pii/S1526590025008715"
    },
    {
+    "type": "other",
+    "label": "Full text (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12965388/",
+    "version": "author_manuscript"
+   },
+   {
     "type": "maps",
     "label": "Brain pattern (signature)",
     "url": "https://github.com/canlab/Neuroimaging_Pattern_Masks/tree/master/Multivariate_signature_patterns/2026_Murillo_PiFoneM"
