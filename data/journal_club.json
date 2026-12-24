@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "channel": null,
  "items": [
+  {
+   "id": "shared2026sonnet",
+   "slack_ts": "1798093799.638569",
+   "shared_on": "2026-12-24",
+   "shared_by": "Li-Bo Zhang",
+   "n_comments": 0,
+   "reactions": [],
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "doi": null,
+   "title": "A Sonnet for Another Machine",
+   "abstract": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "authors": [],
+   "journal": "OpenAI",
+   "year": null,
+   "pdf_url": null,
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1798093799638569",
+   "kind": "link"
+  },
   {
    "id": "sun2025precision",
    "slack_ts": "1797899187.610999",
