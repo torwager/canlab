@@ -307,7 +307,7 @@
   },
   "abstract_source": "pdf",
   "citation_original": "Dehghani, A., Gantz, D. M., Murphy, E. K., Nitsche, M. A., Halter, R. J., & Wager, T. D. (2026) Transcranial direct current stimulation of primary motor cortex reduces thermal pain. PAIN 167(4):p 880-892. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "acild2026neuromarkers",
@@ -1877,7 +1877,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wake, A. H., Crawford, L. S., Meylakh, N., Ramachandran, A., Macefield, V. G., Macey, P. M., Wager, T., Bannister, K., Keay, K. A., & Henderson, L. A. (2026). Differential brainstem circuits mediating conditioned pain modulation induced analgesia and hyperalgesia: A cross-sectional, ultra-high field functional magnetic resonance imaging study. The Journal of Pain: Official Journal of the American Pain Society, 43(106275), 106275. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "miao2026common",
@@ -2111,7 +2111,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wei, Z., Spisak, T., Timmann, D., Scherrer, G., Bingel, U., Wager, T. D., & the Placebo Imaging Consortium. (preprint). Cerebellar activation in human placebo analgesia: Bridging findings from mice to humans. bioRxiv. [online link]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "kwon2026convergent",
@@ -2634,7 +2634,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Dehghani, A., Gantz, D. M., Murphy, E. K., Halter, R. J., & Wager, T. D. (preprint) Temporal Interference Stimulation of the Motor Cortex Produces Frequency-Dependent Analgesia. bioRxiv. [online link]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "crawford2026brainstem",
@@ -3042,7 +3042,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D., (2026) Placebo Effects: Rethinking the mechanisms of morphine analgesia. Current Biology. 36(14), R802-R804. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "bo2026spatiotemporal",
@@ -4728,7 +4728,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Bo, K., & Wager, T. D. (2025). Placebo effects and emotion regulation: conceptual and neural similarities and differences. Handbook of clinical neurology, 213, 17–29. [PDF]",
-  "citations_refreshed": "2026-12-20",
+  "citations_refreshed": "2026-12-26",
   "pdf_search": {
    "last": "2026-10-09",
    "result": "no-published-version",
@@ -6055,7 +6055,7 @@
   "openalex_id": "https://openalex.org/W4415161087",
   "date": "2025-10-14",
   "abstract": "ABSTRACT: Chronic pain is a complex and multifaceted disease, with biological causes distributed across tissues and bodily systems and influenced by psychological and social factors. A major aim of pain research is to find better ways to measure signals associated with chronic pain and thus predict, track, and treat pain conditions. Emerging biological measures related to the metabolic, immune, and nervous systems hold promise for identifying the physiology underlying pain and developing new treatments. Developing such measures will require multimodal datasets from large samples in combination with methodological advances. The Acute to Chronic Pain Signatures (A2CPS) Program serves as a model for such an effort, and its data will provide investigational opportunities for years to come. Acute to Chronic Pain Signatures is collecting multiomics, psychosocial, functional, and neuroimaging data from 2800 individuals before and after thoracic or knee replacement surgery. In addition to evaluating the prognostic value of previously identified biomarkers for predicting the transition to chronic pain, A2CPS will use machine learning and artificial intelligence to link these multiple data types and identify multimodal biosignatures of future pain. Open sharing of large datasets like that of the A2CPS, and models derived from them, will accelerate discovery and allow researchers to model brain, metabolic, and immune relationships relevant for multiple facets of health.",
-  "cited_by_count": 12,
+  "cited_by_count": 14,
   "oa_status": "green",
   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12614242/",
   "landing_url": "https://doi.org/10.1097/j.pain.0000000000003674",
@@ -6121,7 +6121,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D., Sutherland, S. P., Lindquist, M. A., Sluka, K. A., & The A2CPS Consortium. (2025) Accelerating discovery in pain science: the Acute to Chronic Pain Signatures program. PAIN 116(11), S95-098. [pdf]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "zhang2025cortical",
@@ -6356,7 +6356,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D., Zorina-Lichtenwalter, K., & Friedman, N. P. (in press) A new look at gray-matter decreases in chronic pain. Biological Psychiatry",
-  "citations_refreshed": "2026-12-19",
+  "citations_refreshed": "2026-12-26",
   "pdf_search": {
    "last": "2026-10-09",
    "result": "no-published-version",
@@ -6720,7 +6720,7 @@
   "openalex_id": null,
   "date": "2024-03-22",
   "abstract": "Cognitive reappraisal is fundamental to cognitive therapies and everyday emotion regulation. Analyses using Bayes factors and an axiomatic systems identification approach identified four reappraisal-related components encompassing distributed neural activity patterns across two independent functional magnetic resonance imaging (fMRI) studies (n = 182 and n = 176): (1) an anterior prefrontal system selectively involved in cognitive reappraisal; (2) a fronto-parietal-insular system engaged by both reappraisal and emotion generation, demonstrating a general role in appraisal; (3) a largely subcortical system activated during negative emotion generation but unaffected by reappraisal, including amygdala, hypothalamus and periaqueductal gray; and (4) a posterior cortical system of negative emotion-related regions downregulated by reappraisal. These systems covaried with individual differences in reappraisal success and were differentially related to neurotransmitter binding maps, implicating cannabinoid and serotonin systems in reappraisal. These findings challenge 'limbic'-centric models of reappraisal and provide new systems-level targets for assessing and enhancing emotion regulation.",
-  "cited_by_count": 86,
+  "cited_by_count": 88,
   "oa_status": null,
   "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2023/05/10/2023.04.26.538485.full.pdf",
   "landing_url": null,
@@ -6786,7 +6786,7 @@
   "crossref_checked": true,
   "abstract_source": "pubmed",
   "citation_original": "Bo, K., Kraynak, T. E., Kwon, M., Sun, M., Gianaros, P. J., & Wager, T. D. (2024) et al. A systems identification approach using Bayes factors to deconstruct the brain bases of emotion regulation. Nat Neurosci [PDF].",
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "harp2024neuromarkers",
@@ -7320,7 +7320,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Dehghani, A., Bango, C., Murphy, E. K., Halter, R. J., & Wager T. D. (2024) Independent effects of Transcranial Direct Current Stimulation (tDCS) and Social Influence on Pain. PAIN [pdf]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "botviniknezerr2024placebo",
@@ -8237,7 +8237,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Berman, T., Cushing, C., Manuel, S., Vachon-Presseau, E., Cortese, A., Kawato, M., Woo, C. W., Wager, T. D., Lau, H., Roy, M., & Taschereau-Dumouchel, V. (2024). Modulating subjective pain perception with decoded Montreal Neurological Institute-space neurofeedback: a proof-of-concept study. Philosophical transactions of the Royal Society of London. Series B, Biological sciences, 379(1915), 20230082. [PDF]",
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "picard2024distributed",
@@ -11671,7 +11671,7 @@
   "openalex_id": null,
   "date": "2022-04-25",
   "abstract": "Chronic pain has become a global health problem contributing to years lived with disability and reduced quality of life. Advances in the clinical management of chronic pain have been limited due to incomplete understanding of the multiple risk factors and molecular mechanisms that contribute to the development of chronic pain. The Acute to Chronic Pain Signatures (A2CPS) Program aims to characterize the predictive nature of biomarkers (brain imaging, high-throughput molecular screening techniques, or “omics,” quantitative sensory testing, patient-reported outcome assessments and functional assessments) to identify individuals who will develop chronic pain following surgical intervention. The A2CPS is a multisite observational study investigating biomarkers and collective biosignatures (a combination of several individual biomarkers) that predict susceptibility or resilience to the development of chronic pain following knee arthroplasty and thoracic surgery. This manuscript provides an overview of data collection methods and procedures designed to standardize data collection across multiple clinical sites and institutions. Pain-related biomarkers are evaluated before surgery and up to 3 months after surgery for use as predictors of patient reported outcomes 6 months after surgery. The dataset from this prospective observational study will be available for researchers internal and external to the A2CPS Consortium to advance understanding of the transition from acute to chronic postsurgical pain.",
-  "cited_by_count": 36,
+  "cited_by_count": 37,
   "oa_status": null,
   "oa_url": "https://www.frontiersin.org/articles/10.3389/fmed.2022.849214/pdf",
   "landing_url": null,
@@ -11729,7 +11729,7 @@
   "crossref_checked": true,
   "citation_original": "Berardi, G., Frey-Law, L., Sluka, K. A., et al. (2022). Multi-site Observational Study to Assess Biomarkers for Susceptibility or Resilience to Chronic Pain: The Acute to Chronic Pain Signatures (A2CPS) Study Protocol. Frontiers in Medicine, 9, 849214. PMCID: PMC9082267. [PDF]",
   "authors_truncated": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "petre2022multistudy",
@@ -12510,7 +12510,7 @@
   "openalex_id": null,
   "date": "2022-10-01",
   "abstract": "Mindfulness-based interventions are widely used to target pain, yet their neural mechanisms of action are insufficiently understood. The authors studied neural and subjective pain response in a randomized active-control trial of mindfulness-based stress reduction (MBSR) alongside long-term meditation practitioners. Healthy participants (N=115) underwent functional neuroimaging during a thermal acute pain task before and after random assignment to MBSR (N=28), an active control condition (health enhancement program [HEP]) (N=32), or a waiting list control condition (N=31). Long-term meditators (N=30) completed the same neuroimaging paradigm. Pain response was measured via self-reported intensity and unpleasantness, and neurally via two multivoxel machine-learning-derived signatures: the neurologic pain signature (NPS), emphasizing nociceptive pain processing, and the stimulus intensity independent pain signature-1 (SIIPS1), emphasizing stimulus-independent neuromodulatory processes. The MBSR group showed a significant decrease in NPS response relative to the HEP group (Cohen's d=-0.43) and from pre- to postintervention assessment (d=-0.47). The MBSR group showed small, marginal decreases in NPS relative to the waiting list group (d=-0.36), and in SIIPS1 relative to both groups (HEP group, d=-0.37; waiting list group, d=-0.37). In subjective unpleasantness, the MBSR and HEP groups also showed modest significant reductions compared with the waiting list group (d=-0.45 and d=-0.55). Long-term meditators reported significantly lower pain than nonmeditators but did not differ in neural response. Within the long-term meditator group, cumulative practice during intensive retreat was significantly associated with reduced SIIPS1 (r=-0.65), whereas daily practice was not. Mindfulness training showed associations with pain reduction that implicate differing neural pathways depending on extent and context of practice. Use of neural pain signatures in randomized trials offers promise for guiding the application of mindfulness interventions to pain treatment.",
-  "cited_by_count": 55,
+  "cited_by_count": 56,
   "oa_status": null,
   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9529779/pdf/nihms-1794348.pdf",
   "landing_url": "https://doi.org/10.1176/appi.ajp.21020145",
@@ -12572,7 +12572,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wielgosz J., Kral, T.R.A., Perlman, D.M., Mumford, J.A., Wager, T.D. & Davidson, R.J. (2022) Neural Signatures of Pain Modulation in Short-Term and Long-Term Mindfulness Training: A Randomized Active-Control Trial. The American Journal of Psychiatry, 179(10), 758–767. PMID: 35899379. PMCID: PMC9529779. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "wager2022unpacking",
@@ -12666,7 +12666,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D. & Jung, H. (2022). Unpacking placebo and working memory training effects on cognitive performance. Proceedings of the National Academy of Sciences of the United States of America, 119(42), e2214268119. PMID: 36197960. PMCID: PMC9586315. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "jolly2022recovering",
@@ -12979,7 +12979,7 @@
   "openalex_id": null,
   "date": "2022-12-19",
   "abstract": "Muscle weakness is common in many neurological, neuromuscular, and musculoskeletal conditions. Muscle size only partially explains muscle strength as adaptions within the nervous system also contribute to strength. Brain-based biomarkers of neuromuscular function could provide diagnostic, prognostic, and predictive value in treating these disorders. Therefore, we sought to characterize and quantify the brain's contribution to strength by developing multimodal MRI pipelines to predict grip strength. However, the prediction of strength was not straightforward, and we present a case of sex being a clear confound in brain decoding analyses. While each MRI modality—structural MRI (i.e., gray matter morphometry), diffusion MRI (i.e., white matter fractional anisotropy), resting state functional MRI (i.e., functional connectivity), and task-evoked functional MRI (i.e., left or right hand motor task activation)—and a multimodal prediction pipeline demonstrated significant predictive power for strength (\n                     R \n                     2 \n                    = 0.108–0.536,\n                     p \n                    ≤ 0.001), after correcting for sex, the predictive power was substantially reduced (\n                     R \n                     2 \n                    = −0.038–0.075). Next, we flipped the analysis and demonstrated that each MRI modality and a multimodal prediction pipeline could significantly predict sex (accuracy = 68.0%−93.3%, AUC = 0.780–0.982,\n                     p \n                    &amp;lt; 0.001). However, correcting the brain features for strength reduced the accuracy for predicting sex (accuracy = 57.3%−69.3%, AUC = 0.615–0.780). Here we demonstrate the effects of sex-correlated confounds in brain-based predictive models across multiple brain MRI modalities for both regression and classification models. We discuss implications of confounds in predictive modeling and the development of brain-based MRI biomarkers, as well as possible strategies to overcome these barriers.",
-  "cited_by_count": 15,
+  "cited_by_count": 16,
   "oa_status": null,
   "oa_url": null,
   "landing_url": null,
@@ -13034,7 +13034,7 @@
   "abstract_source": "crossref",
   "crossref_checked": true,
   "citation_original": "Weber II, K.A., Teplin, Z.M., Wager, T.D., Law, C.S.W., Prabhakar, N., Ashar, Y.K., Gilam, G., Banerjee, S., Delp, S.L., Glover, G.H., Hastie, T.J., Mackey, S. (2022). Confounds in Neuroimaging: A Clear Case of Sex being a Confound in Brain Prediction. Frontiers in Neurology, 13, 960760. PMID: 36601297. PMCID: PMC9806266. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "dennis2021altered",
@@ -19634,7 +19634,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Banich, M. T., Smolker, H., Snyder, H. R., Lewis-Peacock, J. A., Godinez, D., Wager, T. D., & Hankin, B. L. (2019). Turning down the heat: Neural mechanisms of cognitive control for inhibiting task-irrelevant emotional information during adolescence. Neuropsychologia. 125: 93-108. PMCID: PMC6771039. [PDF]",
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "sha2019common",
@@ -20889,7 +20889,7 @@
    "classified_at": "2026-09-06T19:26:20Z"
   },
   "citation_original": "Wager, T. D., Krishnan, A., Hitchcock, E. (2017). How are Emotions Organized in the Brain? In Fox, A. S., Lapate, R. C., Shackman, A. J. & Davidson, R. J. (Eds.). The nature of emotion. Fundamental questions (2nd edition). New York: Oxford University Press. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "wager2018pinpointing",
@@ -20965,7 +20965,7 @@
    "classified_at": "2026-09-06T19:26:20Z"
   },
   "citation_original": "Wager, T. D. (2018) Pinpointing the pain gene. Nature. 556(7701): 308. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "xzhu2018exposurebased",
@@ -23373,7 +23373,7 @@
    "notes": null,
    "classified_at": "2026-09-07T03:40:08Z"
   },
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "woo2017quantifying",
@@ -26280,7 +26280,7 @@
   "openalex_id": null,
   "date": "2016-04-19",
   "abstract": "Proceedings of the National Academy of Sciences (PNAS), a peer reviewed journal of the National Academy of Sciences (NAS) - an authoritative source of high-impact, original research that broadly spans the biological, physical, and social sciences.",
-  "cited_by_count": 180,
+  "cited_by_count": 181,
   "oa_status": null,
   "oa_url": "https://www.pnas.org/content/pnas/113/18/E2474.full.pdf",
   "landing_url": null,
@@ -26332,7 +26332,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D., Atlas, L. Y., Botvinick, M.M., Chang, L. J., Coghill, R. C., Davis, K.D., Iannetti, G.D., Poldrack, R.A., Shackman, A.J. & Yarkoni, T. (2016). Pain in the ACC? Proceedings of the National Academy of Sciences. 113(18): E2474-E2475. PMCID: PMC4983860. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "ashar2016towards",
@@ -27364,7 +27364,7 @@
    "classified_at": "2026-09-06T19:26:20Z"
   },
   "citation_original": "Wager, T. D. (2015). Using Neuroimaging to Understand Pain: Pattern Recognition and the Path from Brain Mapping to Mechanisms. In: Apkarian, V. (Eds.) The Brain Adapting with Pain. Wolters Kluwer Press. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "woo2015predictive",
@@ -28138,7 +28138,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D. & Woo, C. W. (2015). fMRI in analgesic drug discovery. Science Translational Medicine. 7(274):274fs6. PMID: 25673760. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "robinson2015dynamic",
@@ -28358,7 +28358,7 @@
   "openalex_id": null,
   "date": "2015-04-08",
   "abstract": "Understanding emotion is critical for a science of healthy and disordered brain function, but the neurophysiological basis of emotional experience is still poorly understood. We analyzed human brain activity patterns from 148 studies of emotion categories (2159 total participants) using a novel hierarchical Bayesian model. The model allowed us to classify which of five categories--fear, anger, disgust, sadness, or happiness--is engaged by a study with 66% accuracy (43-86% across categories). Analyses of the activity patterns encoded in the model revealed that each emotion category is associated with unique, prototypical patterns of activity across multiple brain systems including the cortex, thalamus, amygdala, and other structures. The results indicate that emotion categories are not contained within any one region or system, but are represented as configurations across multiple brain networks. The model provides a precise summary of the prototypical patterns for each emotion category, and demonstrates that a sufficient characterization of emotion categories relies on (a) differential patterns of involvement in neocortical systems that differ between humans and other species, and (b) distinctive patterns of cortical-subcortical interactions. Thus, these findings are incompatible with several contemporary theories of emotion, including those that emphasize emotion-dedicated brain systems and those that propose emotion is localized primarily in subcortical activity. They are consistent with componential and constructionist views, which propose that emotions are differentiated by a combination of perceptual, mnemonic, prospective, and motivational elements. Such brain-based models of emotion provide a foundation for new translational and clinical approaches.",
-  "cited_by_count": 296,
+  "cited_by_count": 298,
   "oa_status": null,
   "oa_url": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1004066&type=printable",
   "landing_url": "https://doi.org/10.1371/journal.pcbi.1004066",
@@ -28424,7 +28424,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D., Kang. J., Johnson, T. D., Nichols, T. E., Satpute, A. B. & Feldman, Barret, L. (2015). A Bayesian Model of Category-Specific Emotional Brain Responses. PLoS Computational Biology. 11(4): e1004066. PMCID: PMC4390279. [PDF], [Brain Model]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "schafer2015conditioned",
@@ -28718,7 +28718,7 @@
   "openalex_id": null,
   "date": "2015-06-19",
   "abstract": "Placebo effects are beneficial effects that are attributable to the brain-mind responses to the context in which a treatment is delivered rather than to the specific actions of the drug. They are mediated by diverse processes--including learning, expectations and social cognition--and can influence various clinical and physiological outcomes related to health. Emerging neuroscience evidence implicates multiple brain systems and neurochemical mediators, including opioids and dopamine. We present an empirical review of the brain systems that are involved in placebo effects, focusing on placebo analgesia, and a conceptual framework linking these findings to the mind-brain processes that mediate them. This framework suggests that the neuropsychological processes that mediate placebo effects may be crucial for a wide array of therapeutic approaches, including many drugs.",
-  "cited_by_count": 1033,
+  "cited_by_count": 1034,
   "oa_status": null,
   "oa_url": null,
   "landing_url": "https://doi.org/10.1038/nrn3976",
@@ -28779,7 +28779,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D., & Atlas, L. Y. (2015). The neuroscience of placebo effects: connecting context, learning and health. Nature Reviews Neuroscience. 16(7):403-418. PMCID: PMC6013051. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "chang2015sensitive",
@@ -29865,7 +29865,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Atlas, L. Y., Wielgosz, J., Whittington, R. & Wager, T. D. (2014). Specifying the non-specific factors underlying opioid analgesia: Expectancy, attention, and affect. Psychopharmacology. 231(5):813-23. PMCID: PMC3945427. [PDF]",
-  "citations_refreshed": "2026-12-20",
+  "citations_refreshed": "2026-12-26",
   "pdf_search": {
    "last": "2026-10-09",
    "result": "no-published-version",
@@ -29967,7 +29967,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Atlas, L. Y. & Wager, T. D. (2014). A Meta-analysis of Brain Mechanisms of Placebo Analgesia: Consistent Findings and Unanswered Questions. Handbook of Experimental Pharmacology. 225:37-69. PMID: 25304525. [PDF].",
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "reinen2014patients",
@@ -30460,9 +30460,9 @@
   "openalex_id": null,
   "date": "2014-05",
   "abstract": "Cluster-extent based thresholding is currently the most popular method for multiple comparisons correction of statistical maps in neuroimaging studies, due to its high sensitivity to weak and diffuse signals. However, cluster-extent based thresholding provides low spatial specificity; researchers can only infer that there is signal somewhere within a significant cluster and cannot make inferences about the statistical significance of specific locations within the cluster. This poses a particular problem when one uses a liberal cluster-defining primary threshold (i.e., higher p-values), which often produces large clusters spanning multiple anatomical regions. In such cases, it is impossible to reliably infer which anatomical regions show true effects. From a survey of 814 functional magnetic resonance imaging (fMRI) studies published in 2010 and 2011, we show that the use of liberal primary thresholds (e.g., p<.01) is endemic, and that the largest determinant of the primary threshold level is the default option in the software used. We illustrate the problems with liberal primary thresholds using an fMRI dataset from our laboratory (N=33), and present simulations demonstrating the detrimental effects of liberal primary thresholds on false positives, localization, and interpretation of fMRI findings. To avoid these pitfalls, we recommend several analysis and reporting procedures, including 1) setting primary p<.001 as a default lower limit; 2) using more stringent primary thresholds or voxel-wise correction methods for highly powered studies; and 3) adopting reporting practices that make the level of spatial precision transparent to readers. We also suggest alternative and supplementary analysis methods.",
-  "cited_by_count": 1385,
+  "cited_by_count": 1387,
   "oa_status": null,
-  "oa_url": null,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4214144/pdf/nihms636029.pdf",
   "landing_url": "https://doi.org/10.1016/j.neuroimage.2013.12.058",
   "openalex_authors": [
    "Choong-Wan Woo",
@@ -30517,7 +30517,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Woo, C. W., Krishnan, A. & Wager, T. D. (2014). Cluster-extent based thresholding in fMRI analyses: Pitfalls and recommendations. Neuroimage. 91:412-9. PMCID: PMC4214144. [PDF]",
-  "citations_refreshed": "2026-12-19",
+  "citations_refreshed": "2026-12-26",
   "pdf_search": {
    "last": "2026-10-09",
    "result": "no-published-version",
@@ -30610,7 +30610,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D. & Gianaros, P. J. (2014). The Social Brain, Stress, and Psychopathology. JAMA psychiatry. 71(6):622-624. PMID: 24740473. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "jepma2014dynamics",
@@ -30837,7 +30837,7 @@
   "openalex_id": null,
   "date": "2014-08",
   "abstract": "Recent human neuroimaging studies have investigated the neural correlates of either noxious stimulus intensity or reported pain. Although useful, analyzing brain relationships with stimulus intensity and behavior separately does not address how sensation and pain are linked in the central nervous system. In this study, we used multi-level mediation analysis to identify brain mediators of pain--regions in which trial-by-trial responses to heat explained variability in the relationship between noxious stimulus intensity (across 4 levels) and pain. This approach has the potential to identify multiple circuits with complementary roles in pain genesis. Brain mediators of noxious heat effects on pain included targets of ascending nociceptive pathways (anterior cingulate, insula, SII, and medial thalamus) and also prefrontal and subcortical regions not associated with nociceptive pathways per se. Cluster analysis revealed that mediators were grouped into several distinct functional networks, including the following: somatosensory, paralimbic, and striatal-cerebellar networks that increased with stimulus intensity; and 2 networks co-localized with \"default mode\" regions in which stimulus intensity-related decreases mediated increased pain. We also identified \"thermosensory\" regions that responded to increasing noxious heat but did not predict pain reports. Finally, several regions did not respond to noxious input, but their activity predicted pain; these included ventromedial prefrontal cortex, dorsolateral prefrontal cortex, cerebellar regions, and supplementary motor cortices. These regions likely underlie both nociceptive and non-nociceptive processes that contribute to pain, such as attention and decision-making processes. Overall, these results elucidate how multiple distinct brain systems jointly contribute to the central generation of pain.",
-  "cited_by_count": 130,
+  "cited_by_count": 131,
   "oa_status": null,
   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4104234/pdf/nihms597243.pdf",
   "landing_url": "https://doi.org/10.1016/j.pain.2014.05.015",
@@ -30895,7 +30895,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Atlas, L. Y., Lindquist, M. A., Bolger, N., & Wager, T. D. (2014). Brain mediators of the effects of noxious heat on pain. PAIN. 155(8), 1632-1648. PMCID: PMC4104234. [PDF]",
-  "citations_refreshed": "2026-12-20",
+  "citations_refreshed": "2026-12-26",
   "pdf_search": {
    "last": "2026-10-09",
    "result": "no-published-version",
@@ -31850,7 +31850,7 @@
   },
   "abstract_source": "pdf",
   "citation_original": "Atlas, L. Y. & Wager, T. D. (2013). Expectations and Beliefs: Insights from Cognitive Neuroscience In: Ochsner, K.N. & Kosslyn, S.M. (Eds.), The Oxford Handbook of Cognitive Neuroscience Volume 2: The Cutting Edges. Oxford University Press. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "wager2013placebo",
@@ -31933,7 +31933,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D., Fields, H. (2013). Placebo analgesia. In: Wall, P. D., Melzack, R. (Eds.), Textbook of Pain. 362-373. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "koban2011predictors",
@@ -32245,7 +32245,7 @@
   "openalex_id": null,
   "date": "2013-01",
   "abstract": "Neuroimaging can inform cognitive theories to the extent that particular patterns of brain activity are sensitively and specifically associated with particular types of cognitive processes. We illustrate the utility of neuroimaging data in one specific case: understanding cognitive influences on pain. We first argue that pain self-reports are often inadequate to fully characterize pain experience and the processes that underlie it. Then, we describe how neuroimaging measures have been used to corroborate the effects of psychological manipulations on pain by focusing on placebo treatments and demonstrating effects on the best available correlates of pain experience. In addition, using placebo analgesia as an example, we argue that brain evidence is useful for building psychological theories likely to yield valid and generalizable predictions, because biologically informed theories are grounded in the constraints inherent in the relevant physiological systems. Finally, we suggest that neuroimaging findings will become increasingly useful for constraining psychological inference as brain patterns diagnostic of particular types of mental events are identified and characterized. In our view, the relationships between biological findings and cognitive theory are empirically based and must develop through an iterative process of synthesis across studies, topics, and methods.",
-  "cited_by_count": 36,
+  "cited_by_count": 37,
   "oa_status": null,
   "oa_url": null,
   "landing_url": "https://doi.org/10.1177/1745691612469631",
@@ -32307,7 +32307,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D. & Atlas, L. Y. (2013). How Is Pain Influenced by Cognition? Neuroimaging Weighs In. Perspectives on Psychological Science. 8(1):91-97. PMCID: PMC3994173. [PDF]",
-  "citations_refreshed": "2026-12-19",
+  "citations_refreshed": "2026-12-26",
   "pdf_search": {
    "last": "2026-10-09",
    "result": "no-published-version",
@@ -32902,7 +32902,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D., Spicer, J., Insler, R. & Smith, E. E., (2013). The neural bases of distracter-resistant working memory. Cognitive Affective Behavioral Neuroscience. 14(1):90-105. PMCID: PMC3972280. [PDF]",
-  "citations_refreshed": "2026-12-19",
+  "citations_refreshed": "2026-12-26",
   "pdf_search": {
    "last": "2026-10-09",
    "result": "found:citation_pdf_url:publisher",
@@ -33348,7 +33348,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D. & Yarkoni, T. (2012). Establishing homology between monkey and human brains. Nature Methods. 9(3): 237-239. PMID: 22348890. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "roy2012ventromedial",
@@ -34389,7 +34389,7 @@
   "openalex_id": null,
   "date": "2011-01-12",
   "abstract": "Recent studies have identified brain correlates of placebo analgesia, but none have assessed how accurately patterns of brain activity can predict individual differences in placebo responses. We reanalyzed data from two fMRI studies of placebo analgesia (N = 47), using patterns of fMRI activity during the anticipation and experience of pain to predict new subjects' scores on placebo analgesia and placebo-induced changes in pain processing. We used a cross-validated regression procedure, LASSO-PCR, which provided both unbiased estimates of predictive accuracy and interpretable maps of which regions are most important for prediction. Increased anticipatory activity in a frontoparietal network and decreases in a posterior insular/temporal network predicted placebo analgesia. Patterns of anticipatory activity across the cortex predicted a moderate amount of variance in the placebo response (∼12% overall, ∼40% for study 2 alone), which is substantial considering the multiple likely contributing factors. The most predictive regions were those associated with emotional appraisal, rather than cognitive control or pain processing. During pain, decreases in limbic and paralimbic regions most strongly predicted placebo analgesia. Responses within canonical pain-processing regions explained significant variance in placebo analgesia, but the pattern of effects was inconsistent with widespread decreases in nociceptive processing. Together, the findings suggest that engagement of emotional appraisal circuits drives individual variation in placebo analgesia, rather than early suppression of nociceptive processing. This approach provides a framework that will allow prediction accuracy to increase as new studies provide more precise information for future predictive models.",
-  "cited_by_count": 352,
+  "cited_by_count": 354,
   "oa_status": null,
   "oa_url": "https://www.jneurosci.org/content/jneuro/31/2/439.full.pdf",
   "landing_url": "https://doi.org/10.1523/jneurosci.3420-10.2011",
@@ -34454,7 +34454,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D., Atlas, L. Y., Leotti, L. A., & Rilling, J. K. (2011). Predicting individual differences in placebo analgesia: Contributions of brain activity during anticipation and pain experience. The Journal of Neuroscience. 31(2):439-452. NIHMSID: NIHMS355850 PMID: 21228154. [PDF], [Brain Model]",
-  "citations_refreshed": "2026-12-19",
+  "citations_refreshed": "2026-12-26",
   "neuromarkers": [
    {
     "id": "2011-wager-jneuro-placebo-prediction",
@@ -35108,7 +35108,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D., Lindquist, M. A. (2011). Essentials of Functional Magnetic Resonance Imaging. In: Decety, J., Cacioppo, J. T. (Eds.), Handbook of Social Neuroscience. Oxford University Press. [PDF]",
-  "citations_refreshed": "2026-12-19",
+  "citations_refreshed": "2026-12-26",
   "pdf_search": {
    "last": "2026-10-09",
    "result": "no-published-version",
@@ -35923,7 +35923,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D. & Roy, M. (2010). Separate mechanisms for placebo and opiate analgesia? PAIN. 150:8-9. PMID: 20347523. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "etkin2010systems",
@@ -36214,9 +36214,9 @@
   "openalex_id": null,
   "date": "2010-11",
   "abstract": "Conditioning procedures are used in many placebo studies because evidence suggests that conditioning-related placebo responses are usually more robust than those induced by verbal suggestions alone. However, it has not been shown whether there is a causal relation between the number of conditioning trials and the resistance to extinction of placebo and nocebo responses. Here we test the effects of either one or four sessions of conditioning on the modulation of both non-painful and painful stimuli delivered to the dorsum of the foot. Placebo and nocebo manipulations were obtained by pairing green or red light to a series of stimuli that were made lower or higher with respect to a yellow light associated with a series of control stimuli. Subjects were told that the lights would indicate a treatment that would reduce or increase non-painful and painful stimuli to the foot. They were randomly assigned to either Group 1 or 2. Group 1 underwent one session of conditioning and Group 2 received four sessions of conditioning. We found that one session of conditioning (Group 1) induced nocebo responses, but not placebo responses in no pain condition. After one session of conditioning, we observed both nocebo and placebo responses to painful stimulation. However, these effects extinguished over time. Conversely, four sessions of conditioning (Group 2) induced robust placebo and nocebo responses to both non-painful and painful stimuli that persisted over the entire experiment. These findings suggest that the strength of learning may be clinically important for producing long-lasting placebo effects.",
-  "cited_by_count": 347,
+  "cited_by_count": 349,
   "oa_status": null,
-  "oa_url": null,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2955814/pdf/nihms230194.pdf",
   "landing_url": "https://doi.org/10.1016/j.pain.2010.08.007",
   "openalex_authors": [
    "Luana Colloca",
@@ -36273,7 +36273,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Colloca, L., Petrovic, P., Wager. T. D., Ingvar, M., & Benedetti, F. (2010). How the number of learning trials affects placebo and nocebo responses. PAIN. 151(2):430-439. PMCID: PMC2955814. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "yarkoni2010cognitive",
@@ -36930,7 +36930,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D., Lindquist, M. A., Nichols, H., Kober, H. & Van Snellenberg, J. X.. (2009). Evaluating the consistency and specificity of neuroimaging data using meta-analysis. Neuroimage. 45(1): S210-S221. NIHMSID: NIHMS355887 PMCID: PMC3318962. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "salimikhorshidi2009metaanalysis",
@@ -37312,9 +37312,9 @@
   "openalex_id": null,
   "date": "2009-09",
   "abstract": "Social threat is a key component of mental \"stress\" and a potent generator of negative emotions and physiological responses in the body. How the human brain processes social context and drives peripheral physiology, however, is relatively poorly understood. Human neuroimaging and animal studies implicate the dorsal medial prefrontal cortex (MPFC), though this heterogeneous region is likely to contain multiple sub-regions with diverse relationships with physiological reactivity and regulation. We used fMRI combined with a novel multi-level path analysis approach to identify brain mediators of the effects of a public speech preparation task (social evaluative threat, SET) on heart rate (HR). This model provides tests of functional pathways linking experimentally manipulated threat, regional fMRI activity, and physiological output, both across time (within person) and across individuals (between persons). It thus integrates time series connectivity and individual difference analyses in the same path model. The results provide evidence for two dissociable, inversely coupled sub-regions of MPFC that independently mediated HR responses. SET caused activity increases in a more dorsal pregenual cingulate region, whose activity was coupled with HR increases. Conversely, SET caused activity decreases in a right ventromedial/medial orbital region, which were coupled with HR increases. Individual differences in coupling strength in each pathway independently predicted individual differences in HR reactivity. These results underscore both the importance and heterogeneity of MPFC in generating physiological responses to threat.",
-  "cited_by_count": 415,
+  "cited_by_count": 417,
   "oa_status": null,
-  "oa_url": null,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3275821/pdf/nihms162254.pdf",
   "landing_url": null,
   "openalex_authors": [],
   "keywords": [],
@@ -37367,7 +37367,7 @@
   "crossref_checked": true,
   "abstract_source": "pubmed",
   "citation_original": "Wager, T. D., Waugh, C. E., Lindquist, M., Noll, D. C., Fredrickson, B. L. & Taylor, S. F. (2009). Brain mediators of cardiovascular responses to social threat: part I: Reciprocal dorsal and ventral sub-regions of the medial prefrontal cortex and heart-rate reactivity. Neuroimage. 47:821-35. PMCID: PMC3275821. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "wager2009mediatorsb",
@@ -37402,7 +37402,7 @@
   "openalex_id": null,
   "date": "2009-09",
   "abstract": "Social evaluative threat (SET) is a potent stressor in humans that causes autonomic changes, endocrine responses, and multiple health problems. Neuroimaging has recently begun to elucidate the brain correlates of SET, but as yet little is known about the mediating cortical-brainstem pathways in humans. This paper replicates and extends findings in a companion paper (Wager et al., 2009) using an independent cohort of participants and different image acquisition parameters. Here, we focused specifically on relationships between the medial prefrontal cortex (MPFC), midbrain periaqueductal gray (PAG), and heart rate (HR). We applied multi-level path analysis to localize brain mediators of SET effects on HR and self-reported anxiety. HR responses were mediated by opposing signals in two distinct sub-regions of the MPFC-increases in rostral dorsal anterior cingulate cortex (rdACC) and de-activation in ventromedial prefrontal cortex (vmPFC). In addition, HR responses were mediated by PAG. Additional path analyses provided support for two cortical-subcortical pathways: one linking vmPFC, PAG, and HR, and another linking rdACC, thalamus, and HR. PAG responses were linked with HR changes both before and during SET, whereas cortical regions showed stronger connectivity with HR during threat. Self-reported anxiety showed a partially overlapping, but weaker, pattern of mediators, including the vmPFC, dorsomedial prefrontal cortex, and lateral frontal cortex, as well as substantial individual differences that were largely unexplained. Taken together, these data suggest pathways for the translation of social threats into both physiological and experiential responses, and provide targets for future research on the generation and regulation of emotion.",
-  "cited_by_count": 287,
+  "cited_by_count": 288,
   "oa_status": null,
   "oa_url": null,
   "landing_url": "https://doi.org/10.1016/j.neuroimage.2009.05.044",
@@ -37464,7 +37464,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D., van Ast, V. A., Hughes B. L., Davidson, M. L., Lindquist, M. A. & Ochsner, K. N. (2009). Brain mediators of cardiovascular responses to social threat, part II: Prefrontal-subcortical pathways and relationship with anxiety. Neuroimage. 47:836-51. PMID: 19465135. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "wagertd2009essentials",
@@ -37550,7 +37550,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager. T. D., Lindquist, M., & Hernandez, L. (2009). Essentials of functional neuroimaging. In: Handbook of Neuroscience for the Behavioral Sciences. [PDF]",
-  "citations_refreshed": "2026-12-19",
+  "citations_refreshed": "2026-12-26",
   "pdf_search": {
    "last": "2026-10-09",
    "result": "no-published-version",
@@ -37884,7 +37884,7 @@
   },
   "citation_original": "Wager, T. D., Barrett, L. F., Bliss-Moreau, E., Lindquist, K., Duncan, S., Kober, H. et al. (2008). The Neuroimaging of Emotion. In M. Lewis (Ed.), Handbook of Emotion. [PDF]",
   "authors_truncated": true,
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "lindquist2008spatial",
@@ -38112,7 +38112,7 @@
   "openalex_id": null,
   "date": "2008-09",
   "abstract": "Although prefrontal cortex has been implicated in the cognitive regulation of emotion, the cortical-subcortical interactions that mediate this ability remain poorly understood. To address this issue, we identified a right ventrolateral prefrontal region (vlPFC) whose activity correlated with reduced negative emotional experience during cognitive reappraisal of aversive images. We then applied a pathway-mapping analysis on subcortical regions to locate mediators of the association between vlPFC activity and reappraisal success (i.e., reductions in reported emotion). Results identified two separable pathways that together explained approximately 50% of the reported variance in self-reported emotion: (1) a path through nucleus accumbens that predicted greater reappraisal success, and (2) a path through ventral amygdala that predicted reduced reappraisal success (i.e., more negative emotion). These results provide direct evidence that vlPFC is involved in both the generation and regulation of emotion through different subcortical pathways, suggesting a general role for this region in appraisal processes.",
-  "cited_by_count": 1947,
+  "cited_by_count": 1949,
   "oa_status": null,
   "oa_url": "http://www.cell.com/article/S0896627308007538/pdf",
   "landing_url": "https://doi.org/10.1016/j.neuron.2008.09.006",
@@ -38172,7 +38172,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D., Davidson, M. L., Hughes, B. L., Lindquist, M. A. & Ochsner, K. N. (2008). Prefrontal-subcortical pathways mediating successful emotion regulation. Neuron. 59:1037-50. PMID: 18817740. [PDF]",
-  "citations_refreshed": "2026-12-19",
+  "citations_refreshed": "2026-12-26",
   "pdf_search": {
    "last": "2026-10-09",
    "result": "no-published-version",
@@ -38279,7 +38279,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Waugh, C. E., Wager, T. D., Fredrickson, B. L., Noll, D. C., Taylor, S. F. (2008). The neural correlates of trait resilience when anticipating and recovering from threat. Social Cognitive and Affect Neuroscience. 3:322-32. PMID: 19015078.[PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "grinband2008detection",
@@ -38464,7 +38464,7 @@
    "classified_at": "2026-09-06T19:26:20Z"
   },
   "citation_original": "Wager, T. D., Hernandez, L., Jonides, J., & Lindquist, M. (2007). Elements of functional neuroimaging. In J. T. Cacioppo, L. G. Tassinary & G. G. Berntson (Eds.), Handbook of Psychophysiology (4th ed., pp. 19-55). Cambridge: Cambridge University Press. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "lindquist2007validity",
@@ -38756,7 +38756,7 @@
   "openalex_id": null,
   "date": "2007-06-01",
   "abstract": "Meta-analysis is an increasingly popular and valuable tool for summarizing results across many neuroimaging studies. It can be used to establish consensus on the locations of functional regions, test hypotheses developed from patient and animal studies and develop new hypotheses on structure-function correspondence. It is particularly valuable in neuroimaging because most studies do not adequately correct for multiple comparisons; based on statistical thresholds used, we estimate that roughly 10-20% of reported activations in published studies are false positives. In this article, we briefly summarize some of the most popular meta-analytic approaches and their limitations, and we outline a revised multilevel approach with increased validity for establishing consistency across studies. We also discuss multivariate methods by which meta-analysis can be used to develop and test hypotheses about co-activity of brain regions. Finally, we argue that meta-analyses can make a uniquely valuable contribution to predicting psychological states from patterns of brain activity, and we briefly discuss some methods for making such predictions.",
-  "cited_by_count": 487,
+  "cited_by_count": 489,
   "oa_status": null,
   "oa_url": "https://academic.oup.com/scan/article-pdf/2/2/150/27104743/nsm015.pdf",
   "landing_url": "https://doi.org/10.1093/scan/nsm015",
@@ -38815,7 +38815,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D., Lindquist, M. & Kaplan, L. (2007). Meta-analysis of functional neuroimaging data: current and future directions. Social Cognitive and Affective Neuroscience. 2:150-158. PMID: 18985131. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "wager2007placebo",
@@ -38844,7 +38844,7 @@
   "openalex_id": null,
   "date": "2007-06-26",
   "abstract": "Placebo-induced expectancies have been shown to decrease pain in a manner reversible by opioid antagonists, but little is known about the central brain mechanisms of opioid release during placebo treatment. This study examined placebo effects in pain by using positron-emission tomography with [(11)C]carfentanil, which measures regional mu-opioid receptor availability in vivo. Noxious thermal stimulation was applied at the same temperature for placebo and control conditions. Placebo treatment affected endogenous opioid activity in a number of predicted mu-opioid receptor-rich regions that play central roles in pain and affect, including periaqueductal gray and nearby dorsal raphe and nucleus cuneiformis, amygdala, orbitofrontal cortex, insula, rostral anterior cingulate, and lateral prefrontal cortex. These regions appeared to be subdivided into two sets, one showing placebo-induced opioid activation specific to noxious heat and the other showing placebo-induced opioid reduction during warm stimulation in anticipation of pain. These findings suggest that a mechanism of placebo analgesia is the potentiation of endogenous opioid responses to noxious stimuli. Opioid activity in many of these regions was correlated with placebo effects in reported pain. Connectivity analyses on individual differences in endogenous opioid system activity revealed that placebo treatment increased functional connectivity between the periaqueductal gray and rostral anterior cingulate, as hypothesized a priori, and also increased connectivity among a number of limbic and prefrontal regions, suggesting increased functional integration of opioid responses. Overall, the results suggest that endogenous opioid release in core affective brain regions is an integral part of the mechanism whereby expectancies regulate affective and nociceptive circuits.",
-  "cited_by_count": 641,
+  "cited_by_count": 645,
   "oa_status": null,
   "oa_url": "https://www.pnas.org/doi/pdf/10.1073/pnas.0702413104",
   "landing_url": "https://doi.org/10.1073/pnas.0702413104",
@@ -38902,7 +38902,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D., Scott, D. J. & Zubieta, J. K. (2007). Placebo effects on human mu-opioid activity during pain. Proceedings of the National Academy of Sciences. 104:11056-11061. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "zaki2007different",
@@ -39349,7 +39349,7 @@
    "classified_at": "2026-09-07T03:40:08Z"
   },
   "citation_original": "Wager, T.D. (2006). Do We Need to Study the Brain to Understand the Mind? APS Observer. 19(9):25-27. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "summerfield2006neocortical",
@@ -39527,7 +39527,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D., Matre, D., Casey, K. L. (2006). Placebo effects in laser-evoked pain potentials. Brain Behaviour, and Immunity. 3:219-30. PMCID: PMC3735137. [PDF]",
-  "citations_refreshed": "2026-12-19",
+  "citations_refreshed": "2026-12-26",
   "pdf_search": {
    "last": "2026-10-09",
    "result": "no-published-version",
@@ -39566,7 +39566,7 @@
   "openalex_id": null,
   "date": "2006-12",
   "abstract": "Many researchers consider costs in shifting attention and mental set to reflect a basic ability to use top-down goal information to guide action. Although switch costs have been used as measures of individuals' executive function, whether common abilities underlie task set switching across different types of shifting tasks has not been well studied. In 249 participants, we studied whether switch costs in a novel two-choice reaction time task were correlated across variations in two variables: thelocus of representation (stimuli were either perceptually available or stored in working memory [WM]) and which of two judgment tasks was performed. Switch costs were asymmetrical, in that it was easier to switch to the easier judgment, and were related to overall and relative processing speed: Switch costs were higher when the task was more difficult. These factors should be accounted for when one is measuring individual differences in switch costs. After controlling for these effects, we found evidence for a common ability underlying switch costs that involved both task set preparation and response selection; however, residual shift costs, which involve only response selection, were uncorrelated across tasks. Correlations among switch costs were substantially higher within task type (e.g., correlations of WM shifting tasks with other WM shifting tasks and of perceptual tasks with perceptual ones), suggesting that there are also processes unique to switching within WM and switching among visible stimuli.",
-  "cited_by_count": 34,
+  "cited_by_count": 35,
   "oa_status": null,
   "oa_url": "https://link.springer.com/content/pdf/10.3758/BF03195934.pdf",
   "landing_url": "https://doi.org/10.3758/bf03195934",
@@ -39622,7 +39622,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D., Jonides, J., Smith, E. E. (2006). Individual differences in multiple types of shifting attention. Memory & Cognition. 8:1730-43. PMID: 17489298. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "benedetti2005neurobiological",
@@ -39892,7 +39892,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D. & Ochsner, K. N. (2005). Sex differences in the emotional brain. Neuroreport. 16:85-7. PMID: 15671851. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "wager2005accounting",
@@ -39980,7 +39980,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D., Vazquez, A., Hernandez, l. & Noll, D. C. (2005). Accounting for nonlinear BOLD effects in fMRI: parameter estimates and a model for prediction in rapid event-related studies. Neuroimage. 25:206-18. PMID: 15734356. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "wager2005neuralb",
@@ -40062,7 +40062,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D. (2005). The neural bases of placebo effects in anticipation and pain. Seminars in Pain Medicine. 3(1):22-30. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "nichols2005valid",
@@ -40182,7 +40182,7 @@
   "openalex_id": null,
   "date": "2005-05",
   "abstract": "Robust regression techniques are a class of estimators that are relatively insensitive to the presence of one or more outliers in the data. They are especially well suited to data that require large numbers of statistical tests and may contain outliers due to factors not of experimental interest. Both these issues apply particularly to neuroimaging data analysis. We use simulations to compare several robust techniques against ordinary least squares (OLS) regression, and we apply robust regression to second-level (group \"random effects\") analyses in three fMRI datasets. Our results show that robust iteratively reweighted least squares (IRLS) at the 2nd level is a computationally efficient technique that both increases statistical power and decreases false positive rates in the presence of outliers. The benefits of IRLS are apparent with small samples (n = 10) and increase with larger sample sizes (n = 40) in the typical range of group neuroimaging experiments. When no true effects are present, IRLS controls false positive rates at an appropriate level. We show that IRLS can have substantial benefits in analysis of group data and in estimating hemodynamic response shapes from time series data. We provide software to implement IRLS in group neuroimaging analyses.",
-  "cited_by_count": 313,
+  "cited_by_count": 314,
   "oa_status": null,
   "oa_url": null,
   "landing_url": "https://doi.org/10.1016/j.neuroimage.2005.01.011",
@@ -40238,7 +40238,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D., Keller, M. C., Lacey, S. C. & Jonides, J. (2005). Increased sensitivity in neuroimaging analyses using robust regression. Neuroimage. 26:99-113. PMID: 15862210. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "wager2005expectations",
@@ -40319,7 +40319,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D. (2005). Expectations and anxiety as mediators of placebo effects in pain. PAIN. 115(3):225-226. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "wager2005toward",
@@ -40350,7 +40350,7 @@
   "openalex_id": null,
   "date": "2005-06-01",
   "abstract": "Although task switching is often considered one of the fundamental abilities underlying executive functioning and general intelligence, there is little evidence that switching is a unitary construct and little evidence regarding the relationship between brain activity and switching performance. We examined individual differences in multiple types of attention shifting in order to determine whether behavioral performance and fMRI activity are correlated across different types of shifting. The participants (n = 39) switched between objects and attributes both when stimuli were perceptually available (external) and when stimuli were stored in memory (internal). We found that there were more switch-related activations in many regions associated with executive control--including the dorsolateral and medial prefrontal and parietal cortices--when behavioral switch costs were higher (poor performance). Conversely, activation in the ventromedial prefrontal cortex (VMPFC) and the rostral anterior cingulate was consistently correlated with good performance, suggesting a general role for these areas in efficient attention shifting. We discuss these findings in terms of a model of cognitive-emotional interaction in attention shifting, in which reward-related signals in the VMPFC guide efficient selection of tasks in the lateral prefrontal and parietal cortices.",
-  "cited_by_count": 99,
+  "cited_by_count": 100,
   "oa_status": null,
   "oa_url": "https://link.springer.com/content/pdf/10.3758/CABN.5.2.127.pdf",
   "landing_url": "https://doi.org/10.3758/cabn.5.2.127",
@@ -40405,7 +40405,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D., Jonides, J., Smith, E. E. & Nichols, T. E. (2005). Toward a taxonomy of attention shifting: individual differences in fMRI during multiple shift types. Cognitive, Affective, & Behavioral Neuroscience. 2:127-43. PMID: 16180620. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "wager2005placebo",
@@ -40432,7 +40432,7 @@
   "openalex_id": null,
   "date": "2005-07",
   "abstract": "",
-  "cited_by_count": 28,
+  "cited_by_count": 29,
   "oa_status": null,
   "oa_url": null,
   "landing_url": "https://doi.org/10.1016/j.bbi.2005.04.009",
@@ -40489,7 +40489,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D. & Nitschke, J. (2005). Placebo effects in the brain: Linking mental and physiological processes. Brain, Behavior, and Immunity. 19:281-282. PMID: 15908179. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "wager2005common",
@@ -40524,7 +40524,7 @@
   "openalex_id": null,
   "date": "2005-08",
   "abstract": "The ability to inhibit inappropriate responses is central to cognitive control, but whether the same brain mechanisms mediate inhibition across different tasks is not known. We present evidence for a common set of frontal and parietal regions engaged in response inhibition across three tasks: a go/no-go task, a flanker task, and a stimulus-response compatibility task. Regions included bilateral anterior insula/frontal operculum and anterior prefrontal, right dorsolateral and premotor, and parietal cortices. Insula activity was positively correlated with interference costs in behavioral performance in each task. Principal components analysis showed a coherent pattern of individual differences in these regions that was also positively correlated with performance in all three tasks. However, correlations among tasks were low, for both brain activity and performance. We suggest that common interference detection and/or resolution mechanisms are engaged across tasks, and that inter-task correlations in behavioral performance are low because they conflate measurements of common mechanisms with measurements of individual biases unique to each task.",
-  "cited_by_count": 576,
+  "cited_by_count": 577,
   "oa_status": null,
   "oa_url": null,
   "landing_url": "https://doi.org/10.1016/j.neuroimage.2005.01.054",
@@ -40582,7 +40582,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D., Sylvester, C. Y., Lacey S. C., Nee, D. E., Franklin, M. & Jonides, J. (2005). Common and unique components of response inhibition revealed by fMRI. Neuroimage. 27:323-40. PMID: 16019232. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "wager2005neural",
@@ -40662,7 +40662,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Wager, T. D. (2005). The neural bases of placebo effects. Current Directions in Psychological Science. 14(4):175-179. [PDF]",
-  "citations_refreshed": "2026-12-19"
+  "citations_refreshed": "2026-12-26"
  },
  {
   "id": "wager2004painful",
