@@ -206,7 +206,7 @@
    "classified_at": "2026-12-22T17:39:41Z"
   },
   "citation": "Bott, F. S., Turgut, Ö., Zebhauser, P. T., Adhia, D. B., Ashar, Y. K., Day, M. A., Granovsky, Y., Jensen, M. P., Wager, T. D., Yarnitsky, D., Rueckert, D., & Ploner, M. (in press). Advanced machine learning does not overcome the limited prediction of between-individual differences in chronic pain from resting-state EEG. Pain.",
-  "citations_refreshed": "2026-12-23",
+  "citations_refreshed": "2026-12-29",
   "pdf_search": {
    "last": "2026-12-23",
    "result": "not-found",
@@ -756,7 +756,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Lin, XM., Guo, LF., Ni, B., Zhang, JQ., Zhang, XS., Zhang, LB., Wei, ZX., Duan, YY., Hu, L., Zhang, M., Zhang, JY., Shao, M., Jiang, ZY., Huang, YJ., Liu, JX., Cheng, LM., Brooks, J. C. W., Wager, T. D., Tracey, I., Liu, YO., & Kong, YZ. (2026) A Corticospinal Signature for Interindividual Pain Sensitivity. Nature Communications 17, 445. [online link] [PDF]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "liu2026mitoception",
@@ -2259,7 +2259,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Kwon, M., Bo, K., Botvinik-Nezer, R. Kragel, P. A., Oudehove, L. V., Wager, T. D., and The Affective Neuroimaging Consortium (2026) Convergent and selective representations of pain, appetitive processes, aversive processes, and cognitive control in the insula. Nat Commun 17, 5186. [online link]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "burke2026harnessing",
@@ -2386,7 +2386,7 @@
     "note": "Editorial introducing this paper"
    }
   ],
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "taylor2026measuring",
@@ -3579,7 +3579,7 @@
    "classified_at": "2026-09-07T03:40:08Z"
   },
   "citation_original": "Lee, K. M., Rodriguez, J., Hartley, L., Zhang, J., Kragel, P. A., Chanes, L., Wager, T. D., Quigley, K. S., Wald, L. L., Bianciardi, M., Barret, L. F., Theriault, J. E., & Satpute, A. B. (2026) Functional Architecture of the Human Hypothalamus: Cortical Coupling and Subregional Organization Using 7-Tesla fMRI. Network Neuroscience.",
-  "citations_refreshed": "2026-12-22",
+  "citations_refreshed": "2026-12-29",
   "pdf_upgrade": {
    "last": "2026-12-10",
    "result": "not-found",
@@ -3892,7 +3892,7 @@
    "notes": "Tagged from the abstract only (no PDF yet). Encoding models fit with banded ridge regression were counted as machine_learning.",
    "classified_at": "2026-10-26T14:21:12Z"
   },
-  "citations_refreshed": "2026-12-22",
+  "citations_refreshed": "2026-12-29",
   "pdf_search": {
    "last": "2026-11-09",
    "result": "found:openalex:preprint",
@@ -6685,7 +6685,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Ceko, M., Baeuerle, T., Webster, L., Wager, T. D., & Lumley, M. A. (in press) The Effects of Virtual Reality Neuroscience-based Therapy on Clinical and Neuroimaging Outcomes in Patients with Chronic Back Pain: A Randomized Clinical Trial. PAIN",
-  "citations_refreshed": "2026-12-23"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "bo2024systems",
@@ -7113,7 +7113,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Leroux, A., Crainiceanu, C., Zeger, S., Taub, M., Ansari, B., Wager, T. D., Bayman, E., Coffey, C., Langefeld, C., McCarthy, R., Tsodikov, A., Brummet, C., Clauw, D. J., Edwards, R. R., Lindquist, M. A., & ; A2CPS Consortium (2024). Statistical modeling of acute and chronic pain patient-reported outcomes obtained from ecological momentary assessment. PAIN 165(9):p 1955-1965. [PDF]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "lee2024representations",
@@ -7148,7 +7148,7 @@
   "openalex_id": "https://openalex.org/W4399481058",
   "date": "2024-06-10",
   "abstract": "Pleasure and pain are two fundamental, intertwined aspects of human emotions. Pleasurable sensations can reduce subjective feelings of pain and vice versa, and we often perceive the termination of pain as pleasant and the absence of pleasure as unpleasant. This implies the existence of brain systems that integrate them into modality-general representations of affective experiences. Here, we examined representations of affective valence and intensity in an functional MRI (fMRI) study ( n = 58) of sustained pleasure and pain. We found that the distinct subpopulations of voxels within the ventromedial and lateral prefrontal cortices, the orbitofrontal cortex, the anterior insula, and the amygdala were involved in decoding affective valence versus intensity. Affective valence and intensity predictive models showed significant decoding performance in an independent test dataset ( n = 62). These models were differentially connected to distinct large-scale brain networks—the intensity model to the ventral attention network and the valence model to the limbic and default mode networks. Overall, this study identified the brain representations of affective valence and intensity across pleasure and pain, promoting a systems-level understanding of human affective experiences.",
-  "cited_by_count": 25,
+  "cited_by_count": 26,
   "oa_status": "hybrid",
   "oa_url": "https://www.pnas.org/doi/pdf/10.1073/pnas.2310433121",
   "landing_url": "https://doi.org/10.1073/pnas.2310433121",
@@ -7220,7 +7220,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Lee, S. A, Lee, J-J., Han, J., Choi, M., Wager, T. D., Woo, C-W. (2024) Brain Representations of Affective Valence and Intensity in Sustained Pleasure and Pain. PNAS, 121(25):e2310433121 [PDF]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "dehghani2024independent",
@@ -8458,7 +8458,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Lewis-Peacock, J. A., Wager, T. D., & Braver, T. S. (2024) Decoding Mindfulness With Multivariate Predictive Models, Biol Psych CNNI, ISSN 2451-9022 [PDF]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "botviniknezerr2023advancing",
@@ -9139,7 +9139,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Koban, L., Wager, T.D. & Kober, H. (2023). A neuromarker for drug and food craving distinguishes drug users from non-users. Nat Neurosci 26, 316–325 . PMID: 36536243. [PDF] [Link to the signature]",
-  "citations_refreshed": "2026-12-22",
+  "citations_refreshed": "2026-12-29",
   "neuromarkers": [
    {
     "id": "2022-koban-ncs-craving",
@@ -10737,7 +10737,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Koban, L., Andrews-Hanna, J. R., Ives, L., Wager, T. D., & Arch, J. J. (2023) Brain mediators of biased social learning of self-perception in social anxiety disorder. Translational Psychiatry 13, 292. PMID: 37978165. PMCID: PMC10656563. [PDF]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "ashar2023reattribution",
@@ -11964,7 +11964,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Čeko, M., Kragel, P.A., Woo, C-W., López-Solà, M. & Wager, T.D. (2022). Common and stimulus-type-specific brain representations of negative affect. Nature Neuroscience. 25(6):760-770. PMID: 35637370. [PDF], [Brain Pattern Masks]",
-  "citations_refreshed": "2026-12-23",
+  "citations_refreshed": "2026-12-29",
   "neuromarkers": [
    {
     "id": "2021-ceko-mpa2-multiaversive",
@@ -12025,7 +12025,7 @@
   "openalex_id": null,
   "date": "2022-05-30",
   "abstract": "Characterizing cerebral contributions to individual variability in pain processing is crucial for personalized pain medicine, but has yet to be done. In the present study, we address this problem by identifying brain regions with high versus low interindividual variability in their relationship with pain. We trained idiographic pain-predictive models with 13 single-trial functional MRI datasets (n = 404, discovery set) and quantified voxel-level importance for individualized pain prediction. With 21 regions identified as important pain predictors, we examined the interindividual variability of local pain-predictive weights in these regions. Higher-order transmodal regions, such as ventromedial and ventrolateral prefrontal cortices, showed larger individual variability, whereas unimodal regions, such as somatomotor cortices, showed more stable pain representations across individuals. We replicated this result in an independent dataset (n = 124). Overall, our study identifies cerebral sources of individual differences in pain processing, providing potential targets for personalized assessment and treatment of pain.",
-  "cited_by_count": 93,
+  "cited_by_count": 94,
   "oa_status": null,
   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9435464/pdf/nihms-1800962.pdf",
   "landing_url": "https://doi.org/10.1038/s41593-022-01081-x",
@@ -12101,7 +12101,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Kohoutová, L., Atlas, L.Y., Büchel, C., Buhle, J.T., Geuter, S., Jepma, M., Koban, L., Krishnan, A., Lee, D.H., Lee, S., Roy, M., Schafer, S.M., Schmidt, L., Wager, T.D. & Woo, C-W. (2022). Individual variability in brain representations of pain. Nature Neuroscience. 25(6):749–759. PMID: 35637368. PMCID: PMC9435464. [PDF]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "coll2022neural",
@@ -12475,7 +12475,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Klein, S., Kruse, O., Tapia León, I., Van Oudenhove, L., Van ’t Hof, S.R., Klucken, T., Wager, T.D., & Stark, S. (2022). Cross-paradigm integration shows a common neural basis for aversive and appetitive conditioning. NeuroImage, 263, 119594. PMID: 36041642. [PDF]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "wielgoszj2022neural",
@@ -13385,7 +13385,7 @@
   "crossref_checked": true,
   "citation_original": "Busch*, E. L., Slipski*, L., Ma, F., Swaroop Guntupalli, J., di Oleggio Castello, M. V., Huckins, J. F., Nastase, S. A., Gobbini, I., Wager, T. D. & Haxby, J. V. (2021). Hybrid Hyperalignment: A single high-dimensional model of shared information embedded in cortical patterns of response and functional connectivity. Neuroimage. 233: 117975. PMID: 33762217. [PDF]",
   "preprint_doi": "10.1101/2020.11.25.398883",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "eversawm2021letter",
@@ -13639,7 +13639,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Lee, J., Kim, H. K., Čeko, M., 4, Park, B., Lee, S., Park, H., Roy, M., Kim, S., Wager, T. D. & Woo, C. W. (2021). A neuroimaging biomarker for sustained experimental and clinical pain. Nature Medicine. 27: 174-182. PMID: 33398159. [PDF], [Code], [Dataset]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "sicorello2021affective",
@@ -14100,7 +14100,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Koban, L., Gianaros, P.J. Kober, H. & Wager, T.D. (2021). The Self in Context: Brain Systems Linking Mental and Physical Health. Nature Reviews Neuroscience. 22 (5): 309–22. PMID: 33790441. [PDF]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "ashar2021markers",
@@ -14779,7 +14779,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Kragel, P.A., Čeko, M., Theriault, J., Chen, D., Satpute, A.B., Wald, L.W., Lindquist, M.A., Feldman Barret, L. & Wager, T.D. (2021). A human colliculus-pulvinar-amygdala pathway encodes negative emotion. Neuron. 109(15):2404-2412.e5 PMCID: PMC8349850. [PDF], [Brain Models and Maps], [fMRI Data], [“Multivariate Pathway Identification (MPathI)” by Drs. Wager and Kragel]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "zhang2021gender",
@@ -16479,7 +16479,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Landa, A., Fallon, B. A., Wang, Z., Duan, Y., Liu, F., Feng, L., Wager, T. D., Ochsner, K. & Peterson, B. S. (2020). When it hurts even more: The neural dynamics of pain and interpersonal emotions. Journal of Psychosomatic Research. 128: 109881. PMCID: PMC7055518. [PDF]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "yu2020toward",
@@ -16782,7 +16782,7 @@
   "crossref_checked": true,
   "abstract_source": "pubmed",
   "citation_original": "Kohoutová, L., Heo, J., Cha, S., Lee, S., Moon, T., Wager, T. D. & Woo, C. W. (2020). Interpreting machine learning models in neuroimaging: Towards a unified framework. Nature Protocols. 15: 1399–1435. PMID: 32203486. [PDF], [Video Abstract]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "geuter2020multiple",
@@ -17151,7 +17151,7 @@
   "openalex_id": null,
   "date": "2020-05-02",
   "abstract": "Summary \n                 The mononuclear phagocyte (MP) system consists of macrophages, monocytes, and dendritic cells (DCs). MP subtypes play distinct functional roles in steady state and inflammatory conditions. Though murine MPs are well characterized, their pulmonary and lymph node (LN) human homologs remain poorly understood. To address this gap, we created a gene expression compendium across 15 distinct human and 9 distinct murine MPs from lung, LN, blood, and spleen. Human blood MPs and murine spleen MPs served as validation datasets, as the human-mouse MP homologs are relatively well-defined in these tissues. In-depth RNA sequencing identified corresponding human-mouse MP subtypes and determined marker genes shared and divergent across between species counterparts. Unexpectedly, at the gene expression level, only 13-23% of the top 1000 marker genes (i.e., genes not shared across species-specific MP subtypes) overlapped in corresponding human-mouse MP counterparts, indicating a need for caution when translating mouse studies to human gene targets and functions. Lastly, CD88 was useful in both species to distinguish macrophage and tissue monocytes from DCs. Our cross-species gene expression compendium serves as a resource for future translational studies to investigate beforehand whether pursuing specific MP subtypes, or genes will prove fruitful.",
-  "cited_by_count": 78,
+  "cited_by_count": 79,
   "oa_status": null,
   "oa_url": null,
   "landing_url": "https://doi.org/10.1101/2020.04.30.070839",
@@ -17219,7 +17219,7 @@
   "crossref_checked": true,
   "citation_original": "Leach, S.M, Gibbings, S.L., Tewari, A.D., Atif, S.M., Vestal, B., Danhorn, T., Janssen, W.J., Wager, T.D. & Jakubzick, C.V. (2020) Human and Mouse Transcriptome Profiling Identifies Cross-Species Homology in Pulmonary and Lymph Node Mononuclear Phagocytes. Cell Reports. 33(5):108337. PMID: 33147458. [PDF]",
   "preprint_doi": "10.1101/2020.04.30.070839",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "zhouf2020empathic",
@@ -17894,7 +17894,7 @@
   "crossref_checked": true,
   "citation_original": "Kragel, P., Han, X., Kraynak, T., Gianaros, P. J., & Wager, T.D. (2020). fMRI can be highly reliable, but it depends on what you measure. Psychological Science. 32(4):622-626. PMID: 33685310. [Preprint PDF]",
   "preprint_doi": "10.31234/osf.io/9eaxk",
-  "citations_refreshed": "2026-12-22",
+  "citations_refreshed": "2026-12-29",
   "pdf_search": {
    "last": "2026-10-09",
    "result": "no-published-version",
@@ -19025,7 +19025,7 @@
   "crossref_checked": true,
   "citation_original": "Kragel, P. A., Reddan, M. C., LaBar, K. S., & Wager, T. D. (2019). Emotion schemas are embedded in the human visual system. Science Advances. 5(7): eaaw4358. PMCID: PMC6656543. [PDF], [EmoNet]",
   "preprint_doi": "10.1101/470237",
-  "citations_refreshed": "2026-12-22",
+  "citations_refreshed": "2026-12-29",
   "neuromarkers": [
    {
     "id": "2019-kragel-emotion-schemas",
@@ -19363,7 +19363,7 @@
   "openalex_id": null,
   "date": "2019-01-28",
   "abstract": "Sleep loss increases the experience of pain. However, the brain mechanisms underlying altered pain processing following sleep deprivation are unknown. Moreover, it remains unclear whether ecologically modest night-to-night changes in sleep, within an individual, confer consequential day-to-day changes in experienced pain. Here, we demonstrate that acute sleep deprivation amplifies pain reactivity within human (male and female) primary somatosensory cortex yet blunts pain reactivity in higher-order valuation and decision-making regions of the striatum and insula cortex. Consistent with this altered neural signature, we further show that sleep deprivation expands the temperature range for classifying a stimulus as painful, specifically through a lowering of pain thresholds. Moreover, the degree of amplified reactivity within somatosensory cortex following sleep deprivation significantly predicts this expansion of experienced pain across individuals. Finally, outside of the laboratory setting, we similarly show that even modest nightly changes in sleep quality (increases and decreases) within an individual determine consequential day-to-day changes in experienced pain (decreases and increases, respectively). Together, these data provide a novel framework underlying the impact of sleep loss on pain and, furthermore, establish that the association between sleep and pain is expressed in a night-to-day, bidirectional relationship within a sample of the general population. More broadly, our findings highlight sleep as a novel therapeutic target for pain management within and outside the clinic, including circumstances where sleep is frequently short yet pain is abundant (e.g., the hospital setting).",
-  "cited_by_count": 228,
+  "cited_by_count": 230,
   "oa_status": null,
   "oa_url": "https://www.jneurosci.org/content/jneuro/39/12/2291.full.pdf",
   "landing_url": "https://doi.org/10.1523/jneurosci.2408-18.2018",
@@ -19421,7 +19421,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Krause, A., Prather, A., Wager, T., Lindquist, M., & Walker, M. (2019). The pain of sleep loss: A brain characterization in humans.The Journal of Neuroscience. 39(12): 2291-2300. PMCID: PMC6433768. [PDF]",
-  "citations_refreshed": "2026-12-22",
+  "citations_refreshed": "2026-12-29",
   "pdf_search": {
    "last": "2026-10-09",
    "result": "no-published-version",
@@ -19941,7 +19941,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Kragel, P. A., Bianciardi, M., Hartley, L., Matthewson, G., Choi, J. K., Quigley, K., Wald, L. L., Wager, T. D., Feldman Barrett, L. & Satpute, A. B. (2019). Functional Involvement of Human Periaqueductal Gray and Other Midbrain Nuclei in Cognitive Control. 39(31):6180 – 6189. The Journal of Neuroscience. PMCID: PMC6668211. [PDF], [Brain Model]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "lopezsola2019mechanisms",
@@ -20414,7 +20414,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Koban, L., Jempa, M., Lopez-Sola, M. & Wager, T. D. (2019). Different brain networks mediate the effects of social and conditioned expectations on pain. Nature Communications. 10(1):4096. PMCID: PMC6736972. [PDF]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "chen2019socially",
@@ -20610,7 +20610,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Kober, H., Buhle, J., Weber, J., Ochsner, K. N. & Wager, T. D. (2019). Let it be: Mindful-acceptance down-regulates pain and negative emotion. Social Cognitive and Affective Neuroscience. 14(11):1147-1158. PMCID: PMC7057281. [PDF]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "lopezsola2018transforming",
@@ -21792,7 +21792,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Kragel, P. A., Kano, M., Van Oudenhove, L., Ly, H. G., Dupont, P., Rubio, A., Delon-Martin, C., Bonaz, B. L., Manuck, S. B., Gianaros, P. J., Ceko, M., Losin, R. E. A., Woo, C. W., Nichols, T. E., Wager, T. D. (2018). Generalizable representations of pain, cognitive control, and negative emotion in medial frontal cortex. Nature neuroscience. 21(2): 283-289. PMCID: PMC5801068. [PDF], [Code], [Brain Model]",
-  "citations_refreshed": "2026-12-22",
+  "citations_refreshed": "2026-12-29",
   "neuromarkers": [
    {
     "id": "2018-kragel-mfc-generalizability",
@@ -21892,7 +21892,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Koban, L., Kusko, D., & Wager, T. D. (2018). Generalization of learned pain modulation depends on explicit learning. Acta Psycholgica. 184: 75-84. PMCID: PMC5847433. [PDF], [Paradigm]",
-  "citations_refreshed": "2026-12-22",
+  "citations_refreshed": "2026-12-29",
   "pdf_search": {
    "last": "2026-10-09",
    "result": "no-published-version",
@@ -22096,7 +22096,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Kragel, P. A., Koban, L., Feldman Barrett, L., & Wager, T. D. (2018). Representation, Pattern Information, and Brain Signatures: From Neurons to Neuroimaging. Neuron. 99(2): 257-273. PMCID: PMC6296466. [PDF]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "casey2018adolescent",
@@ -22147,7 +22147,7 @@
   "openalex_id": null,
   "date": "2018-08",
   "abstract": "The ABCD study is recruiting and following the brain development and health of over 10,000 9–10 year olds through adolescence. The imaging component of the study was developed by the ABCD Data Analysis and Informatics Center (DAIC) and the ABCD Imaging Acquisition Workgroup. Imaging methods and assessments were selected, optimized and harmonized across all 21 sites to measure brain structure and function relevant to adolescent development and addiction. This article provides an overview of the imaging procedures of the ABCD study, the basis for their selection and preliminary quality assurance and results that provide evidence for the feasibility and age-appropriateness of procedures and generalizability of ﬁndings to the existent literature.",
-  "cited_by_count": 2539,
+  "cited_by_count": 2548,
   "oa_status": null,
   "oa_url": "https://www.sciencedirect.com/science/article/pii/S1878929317301214/pdf",
   "landing_url": null,
@@ -22203,7 +22203,7 @@
   "abstract_source": "pdf",
   "crossref_checked": true,
   "citation_original": "Casey, B. J., Cannonier, T., Conley, M. I., Cohen, A. O., Barch, D. M., Heitzeg, M. M., Soules, M. E., Teslovich, T., Dellarco, D. V., Garavan, H., Orr, C. A., Wager, T. D., … Dale, A. M., ABCD Imaging Acquisition Workgroup (2018). The adolescent brain cognitive development (ABCD) study: Imaging acquisition across 21 sites. Developmental Cognitive Neuroscience 32: 43-54. PMCID: PMC5999559. [PDF]",
-  "citations_refreshed": "2026-12-23"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "jepma2018behavioural",
@@ -22397,7 +22397,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Kraynak, T. E., Marsland, A. L., Wager, T. D., Gianaros, P. J. (2018). Functional neuroanatomy of peripheral inflammatory physiology: A meta-analysis of human neuroimaging studies. Neuroscience & Biobehavioral Reviews. 94: 76-92. PMCID: PMC6363360.[PDF], [Brain Model]",
-  "citations_refreshed": "2026-12-22",
+  "citations_refreshed": "2026-12-29",
   "pdf_search": {
    "last": "2026-10-09",
    "result": "no-published-version",
@@ -22694,7 +22694,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Kragel, P.A., Wager, T. D. (2018). Reproducible, generalizable brain models of affective processes. In M. Neta & I. Haas (Eds.) Nebraska Symposium on Motivation. New York, NY: Springer. [PDF]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "satpute2018deconstructing",
@@ -23763,7 +23763,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Koban, L., Kross, E., Woo, C. W., Ruzic, L., & Wager, T. D. (2017). Frontal-Brainstem Pathways Mediating Placebo Effects on Social Rejection.The Journal of neuroscience : the official journal of the Society for Neuroscience, 37(13), 3621–3631 PMCID: PMC5373138 [PDF]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "ashar2017psychological",
@@ -24055,7 +24055,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Chén, O. Y., Crainiceanu, C. M., Ogburn, E. L., Caffo, B. S., Wager, T. D., & Lindquist, M. A. (2017). High-dimensional Multivariate Mediation: with Application to Neuroimaging Data. Biostatistics. 19(2): 121-136. PMCID: PMC5862274. [PDF]",
-  "citations_refreshed": "2026-12-23",
+  "citations_refreshed": "2026-12-29",
   "pdf_search": {
    "last": "2026-10-09",
    "result": "no-published-version",
@@ -24522,7 +24522,7 @@
   "openalex_id": null,
   "date": "2017-07-26",
   "abstract": "Spatial normalization of brains to a standardized space is a widely used approach for group studies in functional magnetic resonance imaging (fMRI) data. Commonly used template-based approaches are complicated by signal dropout and distortions in echo planar imaging (EPI) data. The most widely used software packages implement two common template-based strategies: (1) affine transformation of the EPI data to an EPI template followed by nonlinear registration to an EPI template (EPInorm) and (2) affine transformation of the EPI data to the anatomic image for a given subject, followed by nonlinear registration of the anatomic data to an anatomic template, which produces a transformation that is applied to the EPI data (T1norm). EPI distortion correction can be used to adjust for geometric distortion of EPI relative to the T1 images. However, in practice, this EPI distortion correction step is often skipped. We compare these template-based strategies empirically in four large datasets. We find that the EPInorm approach consistently shows reduced variability across subjects, especially in the case when distortion correction is not applied. EPInorm also shows lower estimates for coregistration distances among subjects (i.e., within-dataset similarity is higher). Finally, the EPInorm approach shows higher T values in a task-based dataset. Thus, the EPInorm approach appears to amplify the power of the sample compared to the T1norm approach when not using distortion correction (i.e., the EPInorm boosts the effective sample size by 12-25%). In sum, these results argue for the use of EPInorm over the T1norm when no distortion correction is used. Hum Brain Mapp 38:5331-5342, 2017. © 2017 The Authors Human Brain Mapping Published by Wiley Periodicals, Inc.",
-  "cited_by_count": 366,
+  "cited_by_count": 370,
   "oa_status": null,
   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hbm.23737",
   "landing_url": "https://doi.org/10.1002/hbm.23737",
@@ -24585,7 +24585,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Calhoun, V. D., Wager, T. D., Krishnan, A., Rosch, K. S., Seymour, K. E., Nebel, M. B., Mostofsky, S. H., Nyalakanai, P. and Kiehl, K. (2017). The impact of T1 versus EPI spatial normalization templates for fMRI data analyses. Human Brain Mapping. 38(11): 5331-5342. PMID: 28745021. [PDF]",
-  "citations_refreshed": "2026-12-23"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "davis2017imaging",
@@ -24871,7 +24871,7 @@
    "notes": "The extracted full text for this batch entry appears to be a different paper (Benedetti & Amanzio, 'Mechanisms of the placebo response', Pulmonary Pharmacology & Therapeutics 2013) rather than Koban et al.'s actual article text; tags here rely on the (matching) title and abstract only, so approach/topic coverage may be incomplete.",
    "classified_at": "2026-09-07T03:40:08Z"
   },
-  "citations_refreshed": "2026-12-22",
+  "citations_refreshed": "2026-12-29",
   "pdf_search": {
    "last": "2026-10-08",
    "result": "linked-local",
@@ -25117,7 +25117,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Cremers, H. R., Wager, T. D., & Yarkoni, T. (2017). The relation between statistical power and inference in fMRI. PLoS One, 12(11): e0184923. PMCID: PMC5695788. [PDF]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "koban2017social",
@@ -25225,7 +25225,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Koban, L., Schneider, R., Ashar, Y. K., Andrews-Hanna, J. R., Landy, L., Moscovitch, D. A., Wager, T. D. & Arch, J. J. (2017). Social anxiety is characterized by biased learning about performance and the self. Emotion. 17(8): 1144-1155. PMCID: PMC5623172. [PDF], [Paradigm]",
-  "citations_refreshed": "2026-12-22",
+  "citations_refreshed": "2026-12-29",
   "pdf_search": {
    "last": "2026-10-09",
    "result": "no-published-version",
@@ -25669,7 +25669,7 @@
   "openalex_id": null,
   "date": "2016-02",
   "abstract": "Social information can profoundly influence behavior, but its effects are often explained in terms of \"conformity,\" implying effects on decision-making and communication rather than deeper sensory modulation. We examined whether information about other people's pain reports affected both participants' pain experience and skin conductance responses (SCR) during pain. Sixty volunteers experienced painful heat stimulation preceded by 2 kinds of informational cues: (a) nonreinforced social information indicating low or high pain ratings from previous participants; and (b) reinforced conditioned stimuli (CSlow, CShigh). Both high-pain social information and CShigh cues enhanced pain and SCRs relative to their respective controls, with particularly robust effects of social information. Effects of both manipulations on both pain and SCRs were mediated by trial-by-trial pain expectancies. These results demonstrate strong social influences on pain and autonomic responses, and suggest that expectations from multiple sources can influence pain physiology independent of reinforcement.",
-  "cited_by_count": 110,
+  "cited_by_count": 111,
   "oa_status": null,
   "oa_url": null,
   "landing_url": "https://doi.org/10.1037/emo0000087",
@@ -25733,7 +25733,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Koban, L., & Wager, T. D. (2016). Beyond conformity: Social influences on pain reports and physiology. Emotion. 16(1):24-32.PMCID: PMC4718820. [PDF], [Paradigm]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "pauli2016regional",
@@ -26464,7 +26464,7 @@
   "openalex_id": null,
   "date": "2016-06-14",
   "abstract": "Understanding how humans represent others' pain is critical for understanding pro-social behavior. 'Shared experience' theories propose common brain representations for somatic and vicarious pain, but other evidence suggests that specialized circuits are required to experience others' suffering. Combining functional neuroimaging with multivariate pattern analyses, we identified dissociable patterns that predicted somatic (high versus low: 100%) and vicarious (high versus low: 100%) pain intensity in out-of-sample individuals. Critically, each pattern was at chance in predicting the other experience, demonstrating separate modifiability of both patterns. Somatotopy (upper versus lower limb: 93% accuracy for both conditions) was also distinct, located in somatosensory versus mentalizing-related circuits for somatic and vicarious pain, respectively. Two additional studies demonstrated the generalizability of the somatic pain pattern (which was originally developed on thermal pain) to mechanical and electrical pain, and also demonstrated the replicability of the somatic/vicarious dissociation. These findings suggest possible mechanisms underlying limitations in feeling others' pain, and present new, more specific, brain targets for studying pain empathy.",
-  "cited_by_count": 252,
+  "cited_by_count": 254,
   "oa_status": null,
   "oa_url": null,
   "landing_url": "https://doi.org/10.7554/elife.15166",
@@ -26540,7 +26540,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Krishnan, A., Woo, C. W., Chang, L. J., Ruzic, L., Gu, X., Lopez-Sola, M., Jackson, P. L., Pujol, J., Fan, J. & Wager, T. D. (2016). Somatic and vicarious pain are represented by dissociable multivariate brain patterns. eLife. 5:e15166. PMCID: PMC4907690. [PDF], [Brain Model]",
-  "citations_refreshed": "2026-12-22",
+  "citations_refreshed": "2026-12-29",
   "neuromarkers": [
    {
     "id": "2016-krishnan-elife-vps",
@@ -27762,7 +27762,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Cremers, H. R., Veer, I. M., Spinhoven, P., Rombouts, S. A. R. B., Yarkoni, T., Wager, T. D., & Roelofs, K. (2015). Altered cortical-amygdala coupling in social anxiety disorder during the anticipation of giving a public speech. Psychological Medicine. 45(7):1521-9. PMCID: PMC6892398. [PDF]",
-  "citations_refreshed": "2026-12-22",
+  "citations_refreshed": "2026-12-29",
   "pdf_search": {
    "last": "2026-10-09",
    "result": "no-published-version",
@@ -27866,7 +27866,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Chang, L. J., Reddan, M., Ashar, Y. K., Eisenbarth, H., & Wager, T. D. (2015). The challenges of forecasting resilience. Behavioral and Brain Sciences. 38. PMID: 26785725. [PDF]",
-  "citations_refreshed": "2026-12-23"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "woo2015distinct",
@@ -28812,7 +28812,7 @@
   "openalex_id": null,
   "date": "2015-06-22",
   "abstract": "Neuroimaging has identified many correlates of emotion but has not yet yielded brain representations predictive of the intensity of emotional experiences in individuals. We used machine learning to identify a sensitive and specific signature of emotional responses to aversive images. This signature predicted the intensity of negative emotion in individual participants in cross validation (n =121) and test (n = 61) samples (high-low emotion = 93.5% accuracy). It was unresponsive to physical pain (emotion-pain = 92% discriminative accuracy), demonstrating that it is not a representation of generalized arousal or salience. The signature was comprised of mesoscale patterns spanning multiple cortical and subcortical systems, with no single system necessary or sufficient for predicting experience. Furthermore, it was not reducible to activity in traditional \"emotion-related\" regions (e.g., amygdala, insula) or resting-state networks (e.g., \"salience,\" \"default mode\"). Overall, this work identifies differentiable neural components of negative emotion and pain, providing a basis for new, brain-based taxonomies of affective processes.",
-  "cited_by_count": 373,
+  "cited_by_count": 374,
   "oa_status": null,
   "oa_url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.1002180&type=printable",
   "landing_url": "https://doi.org/10.1371/journal.pbio.1002180",
@@ -28878,7 +28878,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Chang, L. J., Gianaros, P. J., Manuck, S. B., Krishnan, A., & Wager, T. D. (2015). A Sensitive and Specific Neural Signature for Picture-Induced Negative Affect. PLoS Biology. 13(6): e1002180. PMCID: PMC4476709. [PDF], [Brain Model]",
-  "citations_refreshed": "2026-12-23",
+  "citations_refreshed": "2026-12-29",
   "neuromarkers": [
    {
     "id": "2015-chang-plosbiology-pines",
@@ -29682,7 +29682,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Chén, O. Y., Crainiceanu, C. M., Ogburn, E. L., Caffo, B. S., Wager, T. D., & Lindquist, M. A. (2015). High-dimensional Multivariate Mediation: with Application to Neuroimaging Data. Biostatsica. 19(2):121-136. PMCID: PMC5862274. [PDF]",
-  "citations_refreshed": "2026-12-23",
+  "citations_refreshed": "2026-12-29",
   "pdf_search": {
    "last": "2026-10-09",
    "result": "no-published-version",
@@ -32015,7 +32015,7 @@
   "abstract_source": "crossref",
   "crossref_checked": true,
   "citation_original": "Koban, L., Ruzic, L., & Wager, T. D. (2013). Brain Predictors of Individual Differences in Placebo Responding. In L. Colloca, M. A. Flaten & K. Meissner (Eds.), Placebo and Pain: Elsevier/Academic Press. The Journal of Neuroscience. 31(2): 439–452. PMCID: PMC3735131. [PDF]",
-  "citations_refreshed": "2026-12-22",
+  "citations_refreshed": "2026-12-29",
   "pdf_search": {
    "last": "2026-10-12",
    "result": "linked-local",
@@ -32546,7 +32546,7 @@
   "openalex_id": null,
   "date": "2013-06-13",
   "abstract": "In recent years, an explosion of neuroimaging studies has examined cognitive reappraisal, an emotion regulation strategy that involves changing the way one thinks about a stimulus in order to change its affective impact. Existing models broadly agree that reappraisal recruits frontal and parietal control regions to modulate emotional responding in the amygdala, but they offer competing visions of how this is accomplished. One view holds that control regions engage ventromedial prefrontal cortex (vmPFC), an area associated with fear extinction, that in turn modulates amygdala responses. An alternative view is that control regions modulate semantic representations in lateral temporal cortex that indirectly influence emotion-related responses in the amygdala. Furthermore, while previous work has emphasized the amygdala, whether reappraisal influences other regions implicated in emotional responding remains unknown. To resolve these questions, we performed a meta-analysis of 48 neuroimaging studies of reappraisal, most involving downregulation of negative affect. Reappraisal consistently 1) activated cognitive control regions and lateral temporal cortex, but not vmPFC, and 2) modulated the bilateral amygdala, but no other brain regions. This suggests that reappraisal involves the use of cognitive control to modulate semantic representations of an emotional stimulus, and these altered representations in turn attenuate activity in the amygdala.",
-  "cited_by_count": 2240,
+  "cited_by_count": 2251,
   "oa_status": null,
   "oa_url": "https://academic.oup.com/cercor/article-pdf/24/11/2981/855752/bht154.pdf",
   "landing_url": "https://doi.org/10.1093/cercor/bht154",
@@ -32613,7 +32613,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Buhle, J., Silvers, J.A., Wager, T.D., Lopez, R., Onyemekwu, C., Kober, H., Weber, J. & Ochsner, K.N. (2013). Cognitive reappraisal of emotion: A meta-analysis of human neuroimaging studies. Cerebral Cortex. 24(11):2981-90. PMCID: PMC4193464. [PDF], [Brain Model]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "outhred2013acute",
@@ -34088,7 +34088,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Cribben, I., Haraldsdottir, R., Atlas, L. Y., Wager, T. D., Lindquist, M. A. (2012). Dynamic connectivity regression: Determining state-related changes in brain connectivity. NeuroImage. 61(4):907-920. PMID: 22484408. [PDF]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "denny2012metaanalysis",
@@ -34583,7 +34583,7 @@
   "openalex_id": null,
   "date": "2011-03-28",
   "abstract": "How similar are the experiences of social rejection and physical pain? Extant research suggests that a network of brain regions that support the affective but not the sensory components of physical pain underlie both experiences. Here we demonstrate that when rejection is powerfully elicited--by having people who recently experienced an unwanted break-up view a photograph of their ex-partner as they think about being rejected--areas that support the sensory components of physical pain (secondary somatosensory cortex; dorsal posterior insula) become active. We demonstrate the overlap between social rejection and physical pain in these areas by comparing both conditions in the same individuals using functional MRI. We further demonstrate the specificity of the secondary somatosensory cortex and dorsal posterior insula activity to physical pain by comparing activated locations in our study with a database of over 500 published studies. Activation in these regions was highly diagnostic of physical pain, with positive predictive values up to 88%. These results give new meaning to the idea that rejection \"hurts.\" They demonstrate that rejection and physical pain are similar not only in that they are both distressing--they share a common somatosensory representation as well.",
-  "cited_by_count": 892,
+  "cited_by_count": 901,
   "oa_status": null,
   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3076808/pdf/pnas.201102693.pdf",
   "landing_url": "https://doi.org/10.1073/pnas.1102693108",
@@ -34648,7 +34648,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Kross, E., Berman, M. G., Mischel, W., Smith, E. E. & Wager, T. D. (2011). Social Rejection Shares Somatosensory Representations with Physical Pain. Proceedings of the National Academy of Sciences. 108(15):6270-5. PMCID: PMC3076808. [PDF], [Paradigm]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "yarkoni2011largescale",
@@ -34839,7 +34839,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Kross, E., Berman, M. G., Mischel, W., Smith, E. E., & Wager, T. D. (2011). Reply to Iannetti and Mouraux: What functional MRI responses to physical pain tell us about why social rejection “hurts”. Proceedings of the National Academy of Sciences, 108(30), E344-E344. [PDF]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "grinband2011conflict",
@@ -35344,7 +35344,7 @@
   "openalex_id": null,
   "date": "2010",
   "abstract": "Psychological research has placed great emphasis on inhibitory control due to its integral role in normal cognition and clinical disorders. The stop-signal task and associated measure--stop-signal reaction time (SSRT)--provides a well-established paradigm for measuring response inhibition. However, motivational influences on stop-signal performance and SSRT have not been examined. We conceptualize the stop-signal paradigm as a decision-making task involving the trade-off between fast responding and accurate inhibition. In 4 experiments, we demonstrate that performance trade-offs are influenced by inherent motivational biases and explicit strategic control. As a result, SSRT was lower when participants favored correct stopping over fast responding than when the same participants favored fast responding over correct stopping. We present a novel variant of the stop-signal task that uses monetary incentives to manipulate motivated speed-accuracy trade-offs. By sampling performance at multiple-trade-off settings, we obtain a measure of inhibitory ability that is independent of trade-off bias, and thus, more easily interpretable when comparing across participants. We present a working theoretical model to explain the effects of motivational context on response inhibition.",
-  "cited_by_count": 214,
+  "cited_by_count": 216,
   "oa_status": null,
   "oa_url": null,
   "landing_url": "https://doi.org/10.1037/a0016802",
@@ -35399,7 +35399,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Leotti, L. A. & Wager, T. D. (2010). Motivational influences on response inhibition measures. Journal of Experimental Psychology: Human Perception and Performance. 36(2):430-47. PMID: 20364928. [PDF]",
-  "citations_refreshed": "2026-12-22",
+  "citations_refreshed": "2026-12-29",
   "pdf_search": {
    "last": "2026-10-09",
    "result": "no-published-version",
@@ -35662,7 +35662,7 @@
   "abstract_source": "crossref",
   "crossref_checked": true,
   "citation_original": "Kober, H., & Wager, T. D. (2010). Meta-analyses of neuroimaging data. Wiley Interdisciplinary Reviews: Cognitive Science. 1(2): 293-300. PMID: 24052810. [PDF]",
-  "citations_refreshed": "2026-12-22",
+  "citations_refreshed": "2026-12-29",
   "pdf_search": {
    "last": "2026-10-09",
    "result": "no-published-version",
@@ -36621,7 +36621,7 @@
    "classified_at": "2026-09-06T19:26:20Z"
   },
   "citation_original": "Lane, R. D. & Wager, T. D. (2009). Introduction to a special issue of Neuroimage on brain-body medicine. Neuroimage. 47:1-4. PMID: 19524045. [PDF]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "lane2009rebirth",
@@ -36738,7 +36738,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Lane, R. D., Waldstein, S. R., Critchley, H. D., Derbyshire, S. W., Drossman, D. A., Wager, T. D., Schneiderman, N., Chesney, M. A., Jennings, J. R., Lovallo, W. R., Rose, R. M., Thayer, J. F. & Cameron, O. G. (2009). The rebirth of neuroscience in psychosomatic medicine, Part II: clinical applications and implications for research. Psychosomatic Medicine. 71:135-51. PMID: 19196806. [PDF]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "lindquist2009modeling",
@@ -37052,7 +37052,7 @@
   "openalex_id": null,
   "date": "2009-05",
   "abstract": "Vul, Harris, Winkielman, and Pashler (2009), (this issue) claim that many brain-personality correlations in fMRI studies are \"likely … spurious\" (p. 274), and \"should not be believed\" (p. 285). Several of their conclusions are incorrect. First, they incorrectly claim that whole-brain regressions use an invalid and \"nonindependent\" two-step inferential procedure, a determination based on a survey sent to researchers that only included nondiagnostic questions about the descriptive process of plotting one's data. We explain how whole-brain regressions are a valid single-step method of identifying brain regions that have reliable correlations with individual difference measures. Second, they claim that large correlations from whole-brain regression analyses may be the result of noise alone. We provide a simulation to demonstrate that typical fMRI sample sizes will only rarely produce large correlations in the absence of any true effect. Third, they claim that the reported correlations are inflated to the point of being \"implausibly high.\" Though biased post hoc correlation estimates are a well-known consequence of conducting multiple tests, Vul et al. make inaccurate assumptions when estimating the theoretical ceiling of such correlations. Moreover, their own \"meta-analysis suggests that the magnitude of the bias is approximately .12-a rather modest bias.",
-  "cited_by_count": 158,
+  "cited_by_count": 159,
   "oa_status": null,
   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5017149/pdf/nihms814156.pdf",
   "landing_url": "https://doi.org/10.1111/j.1745-6924.2009.01128.x",
@@ -37108,7 +37108,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Lieberman, M. D., Berkman, E. T., & Wager, T. D. (2009). Correlations in Social Neuroscience Aren’t Voodoo: Commentary on Vul et al. (2009) Perspectives on Psychological Science. 4:299-307. PMID: 19524045. [PDF]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "vansnellenberg2009cognitive",
@@ -37277,7 +37277,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Lane, R. D. & Wager, T. D. (2009). The new field of Brain-Body Medicine: what have we learned and where are we headed? Neuroimage. 47:1135-40. PMID: 19524045 . [PDF]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "wager2009mediators",
@@ -38001,7 +38001,7 @@
   "openalex_id": null,
   "date": "2008-08",
   "abstract": "We performed an updated quantitative meta-analysis of 162 neuroimaging studies of emotion using a novel multi-level kernel-based approach, focusing on locating brain regions consistently activated in emotional tasks and their functional organization into distributed functional groups, independent of semantically defined emotion category labels (e.g., \"anger,\" \"fear\"). Such brain-based analyses are critical if our ways of labeling emotions are to be evaluated and revised based on consistency with brain data. Consistent activations were limited to specific cortical sub-regions, including multiple functional areas within medial, orbital, and inferior lateral frontal cortices. Consistent with a wealth of animal literature, multiple subcortical activations were identified, including amygdala, ventral striatum, thalamus, hypothalamus, and periaqueductal gray. We used multivariate parcellation and clustering techniques to identify groups of co-activated brain regions across studies. These analyses identified six distributed functional groups, including medial and lateral frontal groups, two posterior cortical groups, and paralimbic and core limbic/brainstem groups. These functional groups provide information on potential organization of brain regions into large-scale networks. Specific follow-up analyses focused on amygdala, periaqueductal gray (PAG), and hypothalamic (Hy) activations, and identified frontal cortical areas co-activated with these core limbic structures. While multiple areas of frontal cortex co-activated with amygdala sub-regions, a specific region of dorsomedial prefrontal cortex (dmPFC, Brodmann's Area 9/32) was the only area co-activated with both PAG and Hy. Subsequent mediation analyses were consistent with a pathway from dmPFC through PAG to Hy. These results suggest that medial frontal areas are more closely associated with core limbic activation than their lateral counterparts, and that dmPFC may play a particularly important role in the cognitive generation of emotional states.",
-  "cited_by_count": 1339,
+  "cited_by_count": 1343,
   "oa_status": null,
   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2752702/pdf/nihms118173.pdf",
   "landing_url": "https://doi.org/10.1016/j.neuroimage.2008.03.059",
@@ -38069,7 +38069,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Kober, H., Barrett, L. F., Joseph, J., Bliss-Moreau, E., Londquist, K. & Wager T. D. (2008). Functional grouping and cortical-subcortical interactions in emotion: a meta-analysis of neuroimaging studies. Neuroimage. 42:998-1031. PMID: 18579414. [PDF], [Brain Models]",
-  "citations_refreshed": "2026-12-22",
+  "citations_refreshed": "2026-12-29",
   "pdf_search": {
    "last": "2026-10-09",
    "result": "no-published-version",
@@ -38547,7 +38547,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Lindquist, M. A. & Wager, T. D. (2007). Validity and power in hemodynamic response modeling: a comparison study and a new approach. Human Brain Mapping. 8:764-84. [PDF]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "nee2007interference",
@@ -38727,7 +38727,7 @@
   },
   "crossref_checked": true,
   "citation_original": "Lindquist, M.A., Waugh, C., & Wager, T.D. (2007). Modeling state-related fMRI activity using change-point theory. NeuroImage. 35(3): 1125-1141. PMID: 17360198. [PDF]",
-  "citations_refreshed": "2026-12-22"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "wager2007metaanalysis",
