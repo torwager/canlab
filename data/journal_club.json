@@ -1,7 +1,65 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "channel": null,
  "items": [
+  {
+   "id": "kohane2026standard",
+   "slack_ts": "1798555198.276009",
+   "shared_on": "2026-12-29",
+   "shared_by": "Li-Bo Zhang",
+   "n_comments": 0,
+   "reactions": [],
+   "url": "https://ai.nejm.org/doi/full/10.1056/AIe2601578",
+   "doi": "10.1056/aie2601578",
+   "title": "A New Standard for AI-Augmented Peer Review at <i>NEJM AI</i>",
+   "abstract": "AbstractThe new standard of peer review for original research at NEJM AI will include at least one high-quality external human review and at least one AI-assisted review prepared by the handling editor using one or more licensed enterprise AI tools that protect confidentiality. Statistical review will continue to be included under our standard process when indicated. AI will not decide whether a manuscript is accepted, rejected, or revised; that decision belongs to a human editor. The AI-assisted review will enrich the editors' conversation about the manuscript, and our editors will treat AI reviewers as fallible. We believe this augmented path can shorten the time to a decision while producing a decision of equal or better quality. This policy applies only to NEJM AI, not to NEJM or other NEJM Group journals.",
+   "authors": [
+    "Kohane, I. S."
+   ],
+   "journal": "NEJM AI",
+   "year": 2026,
+   "pdf_url": null,
+   "type": "journal-article",
+   "pmid": "43231126",
+   "pmcid": null,
+   "publisher_url": "https://doi.org/10.1056/aie2601578",
+   "permalink": "https://canlab.slack.com/archives/C0NT0J4F8/p1798555198276009",
+   "kind": "paper",
+   "tags": {
+    "topic": [],
+    "approach": [
+     "ai_integration"
+    ],
+    "type": [
+     "commentary"
+    ]
+   },
+   "summary": "NEJM AI announced a new peer review policy requiring at least one human review and one AI-assisted review conducted by editors using licensed enterprise AI tools, with humans retaining final decision authority.",
+   "key_finding": null,
+   "free_keywords": [
+    "peer review policy",
+    "editorial process",
+    "AI-assisted review",
+    "publishing standards",
+    "NEJM AI"
+   ],
+   "classification": {
+    "taxonomy_version": "1.1.0",
+    "prompt_version": "1.2.0",
+    "model": "anthropic:claude-sonnet-5",
+    "input_mode": "abstract",
+    "confidence": 0.9,
+    "notes": "Not a neuroscience research paper; editorial policy piece about AI in journal peer review.",
+    "classified_at": "2026-12-29T18:00:54Z",
+    "usage": {
+     "input_tokens": 348,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 4224,
+     "output_tokens": 196,
+     "cost_usd": 0.01322
+    }
+   }
+  },
   {
    "id": "shared2026sonnet",
    "slack_ts": "1798093799.638569",
